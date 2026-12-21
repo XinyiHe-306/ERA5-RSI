@@ -1,0 +1,13 @@
+{
+  "seed": 20261216,
+  "probe_count": 1024,
+  "non_probe_train_count": 27027,
+  "probe_extreme_hours": 52,
+  "probe_rows_sha256": "df6400fdac8004f2ed9609da3d6efc7aecf257c0a4e5abe78e533e13f9b6c3ef",
+  "mask_seeds": {
+    "spatial": 9100,
+    "variable": 9101,
+    "level": 9102
+  },
+  "validation_touched": false
+}

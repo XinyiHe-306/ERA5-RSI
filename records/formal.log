@@ -1,0 +1,634 @@
+/mnt/era5-project/ERA5_axial_runs/PureRSI_v3_formal_20261220_183726
+/mnt/era5-project/ERA5_axial_runs/ERA5_D2_ContinuousHoldout_20261209_s42/best.pt: OK
+/mnt/era5-project/ERA5_axial_runs/ERA5_D2_AsymWind_20261214_s42/best.pt: OK
+=== [1/6] Verifying Locked ERA5 Split & Training-Only Wind Tail Thresholds ===
+Verified existing split: 218922389a554631c99464c956226dea1e1a4de060259fb08842a06e7857674f
+/mnt/era5-project/ERA5_axial_runs/ERA5_D2_ContinuousHoldout_20261209_s42_split/split_manifest.json: OK
+Verified existing tail artifact: 63660943c21b45747dee1c2dbd3874ba35e29eb6e1208f5f2e547291629cf534
+=== [2/6] Running Exp3: Full 3-Layer Pure RSI (Code Evolution + Self-Verifier + Meta-Strategy) ===
+/opt/conda/lib/python3.11/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+Pure RSI [pure_rsi_3layer] | backend=local_hf | main world_size=2 | parallel arena groups=['0,1', '2,3'] | probe=1024 hrs
+/opt/conda/lib/python3.11/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+Epoch 1 [Gen 0 | gen0_asym_wind_seed w=0.01000]: train_mse=0.124755 val_masked=0.06924420 lr=0.0003->0.0003 wait=0
+Epoch 2 [Gen 0 | gen0_asym_wind_seed w=0.01000]: train_mse=0.059822 val_masked=0.05497833 lr=0.0003->0.0003 wait=0
+Epoch 3 [Gen 0 | gen0_asym_wind_seed w=0.01000]: train_mse=0.049312 val_masked=0.04666955 lr=0.0003->0.0003 wait=0
+Epoch 4 [Gen 0 | gen0_asym_wind_seed w=0.01000]: train_mse=0.044182 val_masked=0.04776626 lr=0.0003->0.0003 wait=1
+Epoch 5 [Gen 0 | gen0_asym_wind_seed w=0.01000]: train_mse=0.040468 val_masked=0.04158093 lr=0.0003->0.0003 wait=0
+Epoch 6 [Gen 0 | gen0_asym_wind_seed w=0.01000]: train_mse=0.037261 val_masked=0.04043974 lr=0.0003->0.0003 wait=0
+Epoch 7 [Gen 0 | gen0_asym_wind_seed w=0.01000]: train_mse=0.035121 val_masked=0.04296884 lr=0.0003->0.0003 wait=1
+Epoch 8 [Gen 0 | gen0_asym_wind_seed w=0.01000]: train_mse=0.032999 val_masked=0.03576463 lr=0.0003->0.0003 wait=0
+Epoch 9 [Gen 0 | gen0_asym_wind_seed w=0.01000]: train_mse=0.031797 val_masked=0.03107028 lr=0.0003->0.0003 wait=0
+Epoch 10 [Gen 0 | gen0_asym_wind_seed w=0.01000]: train_mse=0.030403 val_masked=0.03435641 lr=0.0003->0.0003 wait=1
+Loading weights:   0%|          | 0/750 [00:00<?, ?it/s]Loading weights:   1%|          | 9/750 [00:00<00:09, 74.45it/s]Loading weights:   3%|▎         | 25/750 [00:00<00:06, 118.74it/s]Loading weights:  12%|█▏        | 89/750 [00:00<00:02, 324.40it/s]Loading weights:  16%|█▋        | 122/750 [00:00<00:02, 262.34it/s]Loading weights:  20%|██        | 150/750 [00:00<00:02, 238.31it/s]Loading weights:  23%|██▎       | 175/750 [00:00<00:02, 211.72it/s]Loading weights:  26%|██▋       | 197/750 [00:00<00:02, 200.93it/s]Loading weights:  29%|██▉       | 218/750 [00:01<00:02, 184.34it/s]Loading weights:  32%|███▏      | 237/750 [00:01<00:02, 182.52it/s]Loading weights:  34%|███▍      | 258/750 [00:01<00:02, 185.77it/s]Loading weights:  37%|███▋      | 277/750 [00:01<00:02, 171.25it/s]Loading weights:  39%|███▉      | 295/750 [00:01<00:03, 150.06it/s]Loading weights:  41%|████▏     | 311/750 [00:01<00:03, 127.98it/s]Loading weights:  45%|████▌     | 339/750 [00:01<00:02, 160.30it/s]Loading weights:  48%|████▊     | 357/750 [00:02<00:03, 128.95it/s]Loading weights:  52%|█████▏    | 390/750 [00:02<00:02, 169.62it/s]Loading weights:  62%|██████▏   | 465/750 [00:02<00:00, 300.61it/s]Loading weights:  80%|███████▉  | 598/750 [00:02<00:00, 553.79it/s]Loading weights:  96%|█████████▌| 717/750 [00:02<00:00, 719.04it/s]Loading weights: 100%|██████████| 750/750 [00:02<00:00, 299.04it/s]
+  [RSI Gen 1] Selected=cand_3 (gen1_cand3) | gain=+0.00432 | new_rules=0 | c=1.600 | wall=160.8s
+/opt/conda/lib/python3.11/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+Epoch 11 [Gen 1 | gen1_cand3 w=0.00625]: train_mse=0.029222 val_masked=0.02968215 lr=0.0003->0.0003 wait=0
+Epoch 12 [Gen 1 | gen1_cand3 w=0.00625]: train_mse=0.028153 val_masked=0.02944869 lr=0.0003->0.0003 wait=0
+Epoch 13 [Gen 1 | gen1_cand3 w=0.00625]: train_mse=0.027376 val_masked=0.02666573 lr=0.0003->0.0003 wait=0
+Epoch 14 [Gen 1 | gen1_cand3 w=0.00625]: train_mse=0.026324 val_masked=0.02815553 lr=0.0003->0.0003 wait=1
+Epoch 15 [Gen 1 | gen1_cand3 w=0.00625]: train_mse=0.025842 val_masked=0.03185048 lr=0.0003->0.0003 wait=2
+Epoch 16 [Gen 1 | gen1_cand3 w=0.00625]: train_mse=0.025214 val_masked=0.02614296 lr=0.0003->0.0003 wait=0
+Epoch 17 [Gen 1 | gen1_cand3 w=0.00625]: train_mse=0.024394 val_masked=0.03084194 lr=0.0003->0.0003 wait=1
+Epoch 18 [Gen 1 | gen1_cand3 w=0.00625]: train_mse=0.023766 val_masked=0.02538804 lr=0.0003->0.0003 wait=0
+Epoch 19 [Gen 1 | gen1_cand3 w=0.00625]: train_mse=0.023274 val_masked=0.02632907 lr=0.0003->0.0003 wait=1
+Epoch 20 [Gen 1 | gen1_cand3 w=0.00625]: train_mse=0.023182 val_masked=0.02581070 lr=0.0003->0.0003 wait=2
+  [RSI Gen 2] Selected=control_keep (gen1_cand3) | gain=+0.00000 | new_rules=0 | c=1.600 | wall=146.1s
+Epoch 21 [Gen 2 | gen1_cand3 w=0.00625]: train_mse=0.022533 val_masked=0.02686129 lr=0.0003->0.0003 wait=3
+Epoch 22 [Gen 2 | gen1_cand3 w=0.00625]: train_mse=0.022117 val_masked=0.02302196 lr=0.0003->0.0003 wait=0
+Epoch 23 [Gen 2 | gen1_cand3 w=0.00625]: train_mse=0.021661 val_masked=0.02670009 lr=0.0003->0.0003 wait=1
+Epoch 24 [Gen 2 | gen1_cand3 w=0.00625]: train_mse=0.021373 val_masked=0.02285225 lr=0.0003->0.0003 wait=0
+Epoch 25 [Gen 2 | gen1_cand3 w=0.00625]: train_mse=0.021218 val_masked=0.02459481 lr=0.0003->0.0003 wait=1
+Epoch 26 [Gen 2 | gen1_cand3 w=0.00625]: train_mse=0.020687 val_masked=0.02082333 lr=0.0003->0.0003 wait=0
+Epoch 27 [Gen 2 | gen1_cand3 w=0.00625]: train_mse=0.020597 val_masked=0.02174795 lr=0.0003->0.0003 wait=1
+Epoch 28 [Gen 2 | gen1_cand3 w=0.00625]: train_mse=0.019985 val_masked=0.02081088 lr=0.0003->0.0003 wait=2
+Epoch 29 [Gen 2 | gen1_cand3 w=0.00625]: train_mse=0.020117 val_masked=0.02152495 lr=0.0003->0.0003 wait=3
+Epoch 30 [Gen 2 | gen1_cand3 w=0.00625]: train_mse=0.019479 val_masked=0.02409253 lr=0.0003->0.0003 wait=4
+  [RSI Gen 3] Selected=cand_1 (gen3_cand1) | gain=+0.00303 | new_rules=0 | c=1.600 | wall=113.4s
+Epoch 31 [Gen 3 | gen3_cand1 w=0.01000]: train_mse=0.019369 val_masked=0.02039017 lr=0.0003->0.0003 wait=0
+Epoch 32 [Gen 3 | gen3_cand1 w=0.01000]: train_mse=0.019162 val_masked=0.02040480 lr=0.0003->0.0003 wait=1
+Epoch 33 [Gen 3 | gen3_cand1 w=0.01000]: train_mse=0.018920 val_masked=0.01935095 lr=0.0003->0.0003 wait=0
+Epoch 34 [Gen 3 | gen3_cand1 w=0.01000]: train_mse=0.018832 val_masked=0.02088338 lr=0.0003->0.0003 wait=1
+Epoch 35 [Gen 3 | gen3_cand1 w=0.01000]: train_mse=0.018440 val_masked=0.01918828 lr=0.0003->0.0003 wait=0
+Epoch 36 [Gen 3 | gen3_cand1 w=0.01000]: train_mse=0.018420 val_masked=0.01990390 lr=0.0003->0.0003 wait=1
+Epoch 37 [Gen 3 | gen3_cand1 w=0.01000]: train_mse=0.018425 val_masked=0.01957769 lr=0.0003->0.0003 wait=2
+Epoch 38 [Gen 3 | gen3_cand1 w=0.01000]: train_mse=0.018360 val_masked=0.01900412 lr=0.0003->0.0003 wait=0
+Epoch 39 [Gen 3 | gen3_cand1 w=0.01000]: train_mse=0.018044 val_masked=0.02045078 lr=0.0003->0.0003 wait=1
+Epoch 40 [Gen 3 | gen3_cand1 w=0.01000]: train_mse=0.017639 val_masked=0.01902197 lr=0.0003->0.0003 wait=2
+  [RSI Gen 4] Selected=control_keep (gen3_cand1) | gain=+0.00000 | new_rules=0 | c=1.600 | wall=159.6s
+Epoch 41 [Gen 4 | gen3_cand1 w=0.01000]: train_mse=0.017878 val_masked=0.01904267 lr=0.0003->0.0003 wait=3
+Epoch 42 [Gen 4 | gen3_cand1 w=0.01000]: train_mse=0.017768 val_masked=0.02098932 lr=0.0003->0.0003 wait=4
+Epoch 43 [Gen 4 | gen3_cand1 w=0.01000]: train_mse=0.017627 val_masked=0.01885069 lr=0.0003->0.0003 wait=0
+Epoch 44 [Gen 4 | gen3_cand1 w=0.01000]: train_mse=0.017207 val_masked=0.01926988 lr=0.0003->0.0003 wait=1
+Epoch 45 [Gen 4 | gen3_cand1 w=0.01000]: train_mse=0.017185 val_masked=0.02278471 lr=0.0003->0.0003 wait=2
+Epoch 46 [Gen 4 | gen3_cand1 w=0.01000]: train_mse=0.017156 val_masked=0.01843180 lr=0.0003->0.0003 wait=0
+Epoch 47 [Gen 4 | gen3_cand1 w=0.01000]: train_mse=0.017424 val_masked=0.01743529 lr=0.0003->0.0003 wait=0
+Epoch 48 [Gen 4 | gen3_cand1 w=0.01000]: train_mse=0.016722 val_masked=0.01977205 lr=0.0003->0.0003 wait=1
+Epoch 49 [Gen 4 | gen3_cand1 w=0.01000]: train_mse=0.016956 val_masked=0.01856451 lr=0.0003->0.0003 wait=2
+Epoch 50 [Gen 4 | gen3_cand1 w=0.01000]: train_mse=0.016329 val_masked=0.01788885 lr=0.0003->0.0003 wait=3
+  [RSI Gen 5] Selected=control_keep (gen3_cand1) | gain=+0.00000 | new_rules=0 | c=1.265 | wall=127.2s
+Epoch 51 [Gen 5 | gen3_cand1 w=0.01000]: train_mse=0.016814 val_masked=0.01773471 lr=0.0003->0.0003 wait=4
+Epoch 52 [Gen 5 | gen3_cand1 w=0.01000]: train_mse=0.016452 val_masked=0.01913750 lr=0.0003->0.00015 wait=5
+Epoch 53 [Gen 5 | gen3_cand1 w=0.01000]: train_mse=0.014551 val_masked=0.01620759 lr=0.00015->0.00015 wait=0
+Epoch 54 [Gen 5 | gen3_cand1 w=0.01000]: train_mse=0.014433 val_masked=0.01587766 lr=0.00015->0.00015 wait=0
+Epoch 55 [Gen 5 | gen3_cand1 w=0.01000]: train_mse=0.014324 val_masked=0.01589549 lr=0.00015->0.00015 wait=1
+Epoch 56 [Gen 5 | gen3_cand1 w=0.01000]: train_mse=0.014158 val_masked=0.01522208 lr=0.00015->0.00015 wait=0
+Epoch 57 [Gen 5 | gen3_cand1 w=0.01000]: train_mse=0.014129 val_masked=0.01514182 lr=0.00015->0.00015 wait=0
+Epoch 58 [Gen 5 | gen3_cand1 w=0.01000]: train_mse=0.014265 val_masked=0.01546885 lr=0.00015->0.00015 wait=1
+Epoch 59 [Gen 5 | gen3_cand1 w=0.01000]: train_mse=0.014181 val_masked=0.01515957 lr=0.00015->0.00015 wait=2
+Epoch 60 [Gen 5 | gen3_cand1 w=0.01000]: train_mse=0.013916 val_masked=0.01590537 lr=0.00015->0.00015 wait=3
+  [RSI Gen 6] Selected=control_keep (gen3_cand1) | gain=+0.00000 | new_rules=0 | c=1.265 | wall=126.1s
+Epoch 61 [Gen 6 | gen3_cand1 w=0.01000]: train_mse=0.013969 val_masked=0.01602994 lr=0.00015->0.00015 wait=4
+Epoch 62 [Gen 6 | gen3_cand1 w=0.01000]: train_mse=0.013995 val_masked=0.01524934 lr=0.00015->7.5e-05 wait=5
+Epoch 63 [Gen 6 | gen3_cand1 w=0.01000]: train_mse=0.013066 val_masked=0.01442789 lr=7.5e-05->7.5e-05 wait=0
+Epoch 64 [Gen 6 | gen3_cand1 w=0.01000]: train_mse=0.012921 val_masked=0.01408092 lr=7.5e-05->7.5e-05 wait=0
+Epoch 65 [Gen 6 | gen3_cand1 w=0.01000]: train_mse=0.013073 val_masked=0.01478157 lr=7.5e-05->7.5e-05 wait=1
+Epoch 66 [Gen 6 | gen3_cand1 w=0.01000]: train_mse=0.012831 val_masked=0.01413844 lr=7.5e-05->7.5e-05 wait=2
+Epoch 67 [Gen 6 | gen3_cand1 w=0.01000]: train_mse=0.012794 val_masked=0.01431109 lr=7.5e-05->7.5e-05 wait=3
+Epoch 68 [Gen 6 | gen3_cand1 w=0.01000]: train_mse=0.012683 val_masked=0.01405802 lr=7.5e-05->7.5e-05 wait=4
+Epoch 69 [Gen 6 | gen3_cand1 w=0.01000]: train_mse=0.012780 val_masked=0.01411044 lr=7.5e-05->3.75e-05 wait=5
+Epoch 70 [Gen 6 | gen3_cand1 w=0.01000]: train_mse=0.012341 val_masked=0.01358467 lr=3.75e-05->3.75e-05 wait=0
+  [RSI Gen 7] Selected=control_keep (gen3_cand1) | gain=+0.00000 | new_rules=0 | c=1.125 | wall=123.4s
+Epoch 71 [Gen 7 | gen3_cand1 w=0.01000]: train_mse=0.012367 val_masked=0.01377347 lr=3.75e-05->3.75e-05 wait=1
+Epoch 72 [Gen 7 | gen3_cand1 w=0.01000]: train_mse=0.012237 val_masked=0.01357062 lr=3.75e-05->3.75e-05 wait=2
+Epoch 73 [Gen 7 | gen3_cand1 w=0.01000]: train_mse=0.012282 val_masked=0.01355360 lr=3.75e-05->3.75e-05 wait=3
+Epoch 74 [Gen 7 | gen3_cand1 w=0.01000]: train_mse=0.012200 val_masked=0.01343111 lr=3.75e-05->3.75e-05 wait=0
+Epoch 75 [Gen 7 | gen3_cand1 w=0.01000]: train_mse=0.012274 val_masked=0.01361424 lr=3.75e-05->3.75e-05 wait=1
+Epoch 76 [Gen 7 | gen3_cand1 w=0.01000]: train_mse=0.012153 val_masked=0.01351439 lr=3.75e-05->3.75e-05 wait=2
+Epoch 77 [Gen 7 | gen3_cand1 w=0.01000]: train_mse=0.011982 val_masked=0.01341204 lr=3.75e-05->3.75e-05 wait=3
+Epoch 78 [Gen 7 | gen3_cand1 w=0.01000]: train_mse=0.012278 val_masked=0.01353555 lr=3.75e-05->3.75e-05 wait=4
+Epoch 79 [Gen 7 | gen3_cand1 w=0.01000]: train_mse=0.012176 val_masked=0.01340399 lr=3.75e-05->1.875e-05 wait=5
+Epoch 80 [Gen 7 | gen3_cand1 w=0.01000]: train_mse=0.011899 val_masked=0.01315347 lr=1.875e-05->1.875e-05 wait=0
+  [RSI Gen 8] Selected=control_keep (gen3_cand1) | gain=+0.00000 | new_rules=0 | c=1.125 | wall=135.5s
+Epoch 81 [Gen 8 | gen3_cand1 w=0.01000]: train_mse=0.011797 val_masked=0.01314909 lr=1.875e-05->1.875e-05 wait=1
+Epoch 82 [Gen 8 | gen3_cand1 w=0.01000]: train_mse=0.011851 val_masked=0.01312011 lr=1.875e-05->1.875e-05 wait=2
+Epoch 83 [Gen 8 | gen3_cand1 w=0.01000]: train_mse=0.011851 val_masked=0.01307754 lr=1.875e-05->1.875e-05 wait=0
+Epoch 84 [Gen 8 | gen3_cand1 w=0.01000]: train_mse=0.011836 val_masked=0.01308066 lr=1.875e-05->1.875e-05 wait=1
+Epoch 85 [Gen 8 | gen3_cand1 w=0.01000]: train_mse=0.011786 val_masked=0.01302529 lr=1.875e-05->1.875e-05 wait=0
+Epoch 86 [Gen 8 | gen3_cand1 w=0.01000]: train_mse=0.011726 val_masked=0.01297971 lr=1.875e-05->1.875e-05 wait=1
+Epoch 87 [Gen 8 | gen3_cand1 w=0.01000]: train_mse=0.011841 val_masked=0.01299400 lr=1.875e-05->1.875e-05 wait=2
+Epoch 88 [Gen 8 | gen3_cand1 w=0.01000]: train_mse=0.011872 val_masked=0.01322424 lr=1.875e-05->1.875e-05 wait=3
+Epoch 89 [Gen 8 | gen3_cand1 w=0.01000]: train_mse=0.011802 val_masked=0.01300520 lr=1.875e-05->1.875e-05 wait=4
+Epoch 90 [Gen 8 | gen3_cand1 w=0.01000]: train_mse=0.011710 val_masked=0.01311341 lr=1.875e-05->1e-05 wait=5
+  [RSI Gen 9] Selected=control_keep (gen3_cand1) | gain=+0.00000 | new_rules=0 | c=1.120 | wall=160.5s
+Epoch 91 [Gen 9 | gen3_cand1 w=0.01000]: train_mse=0.011633 val_masked=0.01293339 lr=1e-05->1e-05 wait=0
+Epoch 92 [Gen 9 | gen3_cand1 w=0.01000]: train_mse=0.011524 val_masked=0.01292026 lr=1e-05->1e-05 wait=1
+Epoch 93 [Gen 9 | gen3_cand1 w=0.01000]: train_mse=0.011934 val_masked=0.01288498 lr=1e-05->1e-05 wait=2
+Epoch 94 [Gen 9 | gen3_cand1 w=0.01000]: train_mse=0.011547 val_masked=0.01287486 lr=1e-05->1e-05 wait=0
+Epoch 95 [Gen 9 | gen3_cand1 w=0.01000]: train_mse=0.011653 val_masked=0.01292658 lr=1e-05->1e-05 wait=1
+Epoch 96 [Gen 9 | gen3_cand1 w=0.01000]: train_mse=0.011533 val_masked=0.01287815 lr=1e-05->1e-05 wait=2
+Epoch 97 [Gen 9 | gen3_cand1 w=0.01000]: train_mse=0.011696 val_masked=0.01288347 lr=1e-05->1e-05 wait=3
+Epoch 98 [Gen 9 | gen3_cand1 w=0.01000]: train_mse=0.011659 val_masked=0.01286367 lr=1e-05->1e-05 wait=4
+Epoch 99 [Gen 9 | gen3_cand1 w=0.01000]: train_mse=0.011613 val_masked=0.01283714 lr=1e-05->1e-05 wait=5
+Epoch 100 [Gen 9 | gen3_cand1 w=0.01000]: train_mse=0.011657 val_masked=0.01285094 lr=1e-05->1e-05 wait=6
+  [RSI Gen 10] Selected=control_keep (gen3_cand1) | gain=+0.00000 | new_rules=0 | c=1.120 | wall=114.8s
+Epoch 101 [Gen 10 | gen3_cand1 w=0.01000]: train_mse=0.011638 val_masked=0.01283424 lr=1e-05->1e-05 wait=7
+Epoch 102 [Gen 10 | gen3_cand1 w=0.01000]: train_mse=0.011791 val_masked=0.01281849 lr=1e-05->1e-05 wait=0
+Epoch 103 [Gen 10 | gen3_cand1 w=0.01000]: train_mse=0.011597 val_masked=0.01280332 lr=1e-05->1e-05 wait=1
+Epoch 104 [Gen 10 | gen3_cand1 w=0.01000]: train_mse=0.011701 val_masked=0.01281348 lr=1e-05->1e-05 wait=2
+Epoch 105 [Gen 10 | gen3_cand1 w=0.01000]: train_mse=0.011767 val_masked=0.01283205 lr=1e-05->1e-05 wait=3
+Epoch 106 [Gen 10 | gen3_cand1 w=0.01000]: train_mse=0.011687 val_masked=0.01283926 lr=1e-05->1e-05 wait=4
+Epoch 107 [Gen 10 | gen3_cand1 w=0.01000]: train_mse=0.011605 val_masked=0.01282311 lr=1e-05->1e-05 wait=5
+Epoch 108 [Gen 10 | gen3_cand1 w=0.01000]: train_mse=0.011760 val_masked=0.01280592 lr=1e-05->1e-05 wait=6
+Epoch 109 [Gen 10 | gen3_cand1 w=0.01000]: train_mse=0.011728 val_masked=0.01285685 lr=1e-05->1e-05 wait=7
+Epoch 110 [Gen 10 | gen3_cand1 w=0.01000]: train_mse=0.011644 val_masked=0.01278516 lr=1e-05->1e-05 wait=8
+  [RSI Gen 11] Selected=control_keep (gen3_cand1) | gain=+0.00000 | new_rules=0 | c=1.120 | wall=133.6s
+Epoch 111 [Gen 11 | gen3_cand1 w=0.01000]: train_mse=0.011647 val_masked=0.01279863 lr=1e-05->1e-05 wait=9
+Epoch 112 [Gen 11 | gen3_cand1 w=0.01000]: train_mse=0.011531 val_masked=0.01276204 lr=1e-05->1e-05 wait=0
+Epoch 113 [Gen 11 | gen3_cand1 w=0.01000]: train_mse=0.011619 val_masked=0.01282877 lr=1e-05->1e-05 wait=1
+Epoch 114 [Gen 11 | gen3_cand1 w=0.01000]: train_mse=0.011485 val_masked=0.01276189 lr=1e-05->1e-05 wait=2
+Epoch 115 [Gen 11 | gen3_cand1 w=0.01000]: train_mse=0.011492 val_masked=0.01271420 lr=1e-05->1e-05 wait=3
+Epoch 116 [Gen 11 | gen3_cand1 w=0.01000]: train_mse=0.011514 val_masked=0.01275745 lr=1e-05->1e-05 wait=4
+Epoch 117 [Gen 11 | gen3_cand1 w=0.01000]: train_mse=0.011707 val_masked=0.01272640 lr=1e-05->1e-05 wait=5
+Epoch 118 [Gen 11 | gen3_cand1 w=0.01000]: train_mse=0.011673 val_masked=0.01273007 lr=1e-05->1e-05 wait=6
+Epoch 119 [Gen 11 | gen3_cand1 w=0.01000]: train_mse=0.011702 val_masked=0.01284196 lr=1e-05->1e-05 wait=7
+Epoch 120 [Gen 11 | gen3_cand1 w=0.01000]: train_mse=0.011475 val_masked=0.01276683 lr=1e-05->1e-05 wait=8
+  [RSI Gen 12] Selected=cand_2 (gen12_cand2) | gain=+0.00535 | new_rules=0 | c=1.120 | wall=128.7s
+Epoch 121 [Gen 12 | gen12_cand2 w=0.01000]: train_mse=0.011600 val_masked=0.01274014 lr=1e-05->1e-05 wait=9
+Epoch 122 [Gen 12 | gen12_cand2 w=0.01000]: train_mse=0.011608 val_masked=0.01267661 lr=1e-05->1e-05 wait=0
+Epoch 123 [Gen 12 | gen12_cand2 w=0.01000]: train_mse=0.011419 val_masked=0.01268543 lr=1e-05->1e-05 wait=1
+Epoch 124 [Gen 12 | gen12_cand2 w=0.01000]: train_mse=0.011553 val_masked=0.01272131 lr=1e-05->1e-05 wait=2
+Epoch 125 [Gen 12 | gen12_cand2 w=0.01000]: train_mse=0.011434 val_masked=0.01270461 lr=1e-05->1e-05 wait=3
+Epoch 126 [Gen 12 | gen12_cand2 w=0.01000]: train_mse=0.011618 val_masked=0.01267390 lr=1e-05->1e-05 wait=4
+Epoch 127 [Gen 12 | gen12_cand2 w=0.01000]: train_mse=0.011509 val_masked=0.01271081 lr=1e-05->1e-05 wait=5
+Epoch 128 [Gen 12 | gen12_cand2 w=0.01000]: train_mse=0.011736 val_masked=0.01268287 lr=1e-05->1e-05 wait=6
+Epoch 129 [Gen 12 | gen12_cand2 w=0.01000]: train_mse=0.011414 val_masked=0.01271511 lr=1e-05->1e-05 wait=7
+Epoch 130 [Gen 12 | gen12_cand2 w=0.01000]: train_mse=0.011532 val_masked=0.01269356 lr=1e-05->1e-05 wait=8
+  [RSI Gen 13] Selected=control_keep (gen12_cand2) | gain=+0.00000 | new_rules=0 | c=1.120 | wall=122.3s
+Epoch 131 [Gen 13 | gen12_cand2 w=0.01000]: train_mse=0.011417 val_masked=0.01270229 lr=1e-05->1e-05 wait=9
+Epoch 132 [Gen 13 | gen12_cand2 w=0.01000]: train_mse=0.011535 val_masked=0.01267781 lr=1e-05->1e-05 wait=10
+Epoch 133 [Gen 13 | gen12_cand2 w=0.01000]: train_mse=0.011569 val_masked=0.01266629 lr=1e-05->1e-05 wait=11
+Epoch 134 [Gen 13 | gen12_cand2 w=0.01000]: train_mse=0.011490 val_masked=0.01262735 lr=1e-05->1e-05 wait=12
+Epoch 135 [Gen 13 | gen12_cand2 w=0.01000]: train_mse=0.011563 val_masked=0.01266763 lr=1e-05->1e-05 wait=13
+Epoch 136 [Gen 13 | gen12_cand2 w=0.01000]: train_mse=0.011643 val_masked=0.01264169 lr=1e-05->1e-05 wait=14
+Epoch 137 [Gen 13 | gen12_cand2 w=0.01000]: train_mse=0.011394 val_masked=0.01261747 lr=1e-05->1e-05 wait=0
+Epoch 138 [Gen 13 | gen12_cand2 w=0.01000]: train_mse=0.011438 val_masked=0.01270543 lr=1e-05->1e-05 wait=1
+Epoch 139 [Gen 13 | gen12_cand2 w=0.01000]: train_mse=0.011478 val_masked=0.01267215 lr=1e-05->1e-05 wait=2
+Epoch 140 [Gen 13 | gen12_cand2 w=0.01000]: train_mse=0.011301 val_masked=0.01262367 lr=1e-05->1e-05 wait=3
+  [RSI Gen 14] Selected=control_keep (gen12_cand2) | gain=+0.00000 | new_rules=0 | c=1.120 | wall=177.8s
+Epoch 141 [Gen 14 | gen12_cand2 w=0.01000]: train_mse=0.011455 val_masked=0.01263391 lr=1e-05->1e-05 wait=4
+Epoch 142 [Gen 14 | gen12_cand2 w=0.01000]: train_mse=0.011445 val_masked=0.01261175 lr=1e-05->1e-05 wait=5
+Epoch 143 [Gen 14 | gen12_cand2 w=0.01000]: train_mse=0.011594 val_masked=0.01262150 lr=1e-05->1e-05 wait=6
+Epoch 144 [Gen 14 | gen12_cand2 w=0.01000]: train_mse=0.011266 val_masked=0.01265120 lr=1e-05->1e-05 wait=7
+Epoch 145 [Gen 14 | gen12_cand2 w=0.01000]: train_mse=0.011363 val_masked=0.01261803 lr=1e-05->1e-05 wait=8
+Epoch 146 [Gen 14 | gen12_cand2 w=0.01000]: train_mse=0.011336 val_masked=0.01261347 lr=1e-05->1e-05 wait=9
+Epoch 147 [Gen 14 | gen12_cand2 w=0.01000]: train_mse=0.011475 val_masked=0.01258523 lr=1e-05->1e-05 wait=10
+Epoch 148 [Gen 14 | gen12_cand2 w=0.01000]: train_mse=0.011481 val_masked=0.01267312 lr=1e-05->1e-05 wait=11
+Epoch 149 [Gen 14 | gen12_cand2 w=0.01000]: train_mse=0.011580 val_masked=0.01257336 lr=1e-05->1e-05 wait=12
+Epoch 150 [Gen 14 | gen12_cand2 w=0.01000]: train_mse=0.011331 val_masked=0.01257176 lr=1e-05->1e-05 wait=13
+  [RSI Gen 15] Selected=control_keep (gen12_cand2) | gain=+0.00000 | new_rules=0 | c=1.120 | wall=106.2s
+Epoch 151 [Gen 15 | gen12_cand2 w=0.01000]: train_mse=0.011443 val_masked=0.01256755 lr=1e-05->1e-05 wait=14
+Epoch 152 [Gen 15 | gen12_cand2 w=0.01000]: train_mse=0.011291 val_masked=0.01256104 lr=1e-05->1e-05 wait=0
+Epoch 153 [Gen 15 | gen12_cand2 w=0.01000]: train_mse=0.011493 val_masked=0.01254578 lr=1e-05->1e-05 wait=1
+Epoch 154 [Gen 15 | gen12_cand2 w=0.01000]: train_mse=0.011537 val_masked=0.01254775 lr=1e-05->1e-05 wait=2
+Epoch 155 [Gen 15 | gen12_cand2 w=0.01000]: train_mse=0.011271 val_masked=0.01258963 lr=1e-05->1e-05 wait=3
+Epoch 156 [Gen 15 | gen12_cand2 w=0.01000]: train_mse=0.011326 val_masked=0.01262825 lr=1e-05->1e-05 wait=4
+Epoch 157 [Gen 15 | gen12_cand2 w=0.01000]: train_mse=0.011308 val_masked=0.01252087 lr=1e-05->1e-05 wait=5
+Epoch 158 [Gen 15 | gen12_cand2 w=0.01000]: train_mse=0.011117 val_masked=0.01259913 lr=1e-05->1e-05 wait=6
+Epoch 159 [Gen 15 | gen12_cand2 w=0.01000]: train_mse=0.011275 val_masked=0.01254784 lr=1e-05->1e-05 wait=7
+Epoch 160 [Gen 15 | gen12_cand2 w=0.01000]: train_mse=0.011366 val_masked=0.01251608 lr=1e-05->1e-05 wait=8
+=== [3/6] Running Exp2: 1st-Order Code Evolution Ablation (Frozen Verifier & Frozen Strategy) ===
+/opt/conda/lib/python3.11/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+Pure RSI [first_order_code_ea] | backend=local_hf | main world_size=2 | parallel arena groups=['0,1', '2,3'] | probe=1024 hrs
+/opt/conda/lib/python3.11/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+Epoch 1 [Gen 0 | gen0_asym_wind_seed w=0.01000]: train_mse=0.124756 val_masked=0.06924344 lr=0.0003->0.0003 wait=0
+Epoch 2 [Gen 0 | gen0_asym_wind_seed w=0.01000]: train_mse=0.059823 val_masked=0.05498264 lr=0.0003->0.0003 wait=0
+Epoch 3 [Gen 0 | gen0_asym_wind_seed w=0.01000]: train_mse=0.049322 val_masked=0.04667617 lr=0.0003->0.0003 wait=0
+Epoch 4 [Gen 0 | gen0_asym_wind_seed w=0.01000]: train_mse=0.044190 val_masked=0.04773760 lr=0.0003->0.0003 wait=1
+Epoch 5 [Gen 0 | gen0_asym_wind_seed w=0.01000]: train_mse=0.040475 val_masked=0.04160759 lr=0.0003->0.0003 wait=0
+Epoch 6 [Gen 0 | gen0_asym_wind_seed w=0.01000]: train_mse=0.037266 val_masked=0.04043406 lr=0.0003->0.0003 wait=0
+Epoch 7 [Gen 0 | gen0_asym_wind_seed w=0.01000]: train_mse=0.035127 val_masked=0.04298464 lr=0.0003->0.0003 wait=1
+Epoch 8 [Gen 0 | gen0_asym_wind_seed w=0.01000]: train_mse=0.033004 val_masked=0.03577525 lr=0.0003->0.0003 wait=0
+Epoch 9 [Gen 0 | gen0_asym_wind_seed w=0.01000]: train_mse=0.031801 val_masked=0.03106263 lr=0.0003->0.0003 wait=0
+Epoch 10 [Gen 0 | gen0_asym_wind_seed w=0.01000]: train_mse=0.030406 val_masked=0.03433240 lr=0.0003->0.0003 wait=1
+Loading weights:   0%|          | 0/750 [00:00<?, ?it/s]Loading weights:  21%|██        | 159/750 [00:00<00:00, 1589.87it/s]Loading weights:  42%|████▏     | 318/750 [00:00<00:01, 373.90it/s] Loading weights:  53%|█████▎    | 398/750 [00:01<00:01, 290.45it/s]Loading weights:  62%|██████▏   | 466/750 [00:01<00:00, 341.95it/s]Loading weights:  84%|████████▎ | 628/750 [00:01<00:00, 545.87it/s]Loading weights:  97%|█████████▋| 728/750 [00:01<00:00, 630.28it/s]Loading weights: 100%|██████████| 750/750 [00:01<00:00, 507.98it/s]
+  [RSI Gen 1] Selected=cand_2 (gen1_cand2) | gain=+0.00157 | new_rules=0 | c=1.600 | wall=143.1s
+/opt/conda/lib/python3.11/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+Epoch 11 [Gen 1 | gen1_cand2 w=0.01000]: train_mse=0.029227 val_masked=0.02969650 lr=0.0003->0.0003 wait=0
+Epoch 12 [Gen 1 | gen1_cand2 w=0.01000]: train_mse=0.028158 val_masked=0.02945680 lr=0.0003->0.0003 wait=0
+Epoch 13 [Gen 1 | gen1_cand2 w=0.01000]: train_mse=0.027386 val_masked=0.02666328 lr=0.0003->0.0003 wait=0
+Epoch 14 [Gen 1 | gen1_cand2 w=0.01000]: train_mse=0.026324 val_masked=0.02817026 lr=0.0003->0.0003 wait=1
+Epoch 15 [Gen 1 | gen1_cand2 w=0.01000]: train_mse=0.025845 val_masked=0.03179791 lr=0.0003->0.0003 wait=2
+Epoch 16 [Gen 1 | gen1_cand2 w=0.01000]: train_mse=0.025229 val_masked=0.02629667 lr=0.0003->0.0003 wait=0
+Epoch 17 [Gen 1 | gen1_cand2 w=0.01000]: train_mse=0.024401 val_masked=0.03072352 lr=0.0003->0.0003 wait=1
+Epoch 18 [Gen 1 | gen1_cand2 w=0.01000]: train_mse=0.023764 val_masked=0.02537042 lr=0.0003->0.0003 wait=0
+Epoch 19 [Gen 1 | gen1_cand2 w=0.01000]: train_mse=0.023286 val_masked=0.02638809 lr=0.0003->0.0003 wait=1
+Epoch 20 [Gen 1 | gen1_cand2 w=0.01000]: train_mse=0.023190 val_masked=0.02577204 lr=0.0003->0.0003 wait=2
+  [RSI Gen 2] Selected=control_keep (gen1_cand2) | gain=+0.00000 | new_rules=0 | c=1.600 | wall=134.6s
+Epoch 21 [Gen 2 | gen1_cand2 w=0.01000]: train_mse=0.022540 val_masked=0.02683175 lr=0.0003->0.0003 wait=3
+Epoch 22 [Gen 2 | gen1_cand2 w=0.01000]: train_mse=0.022131 val_masked=0.02300970 lr=0.0003->0.0003 wait=0
+Epoch 23 [Gen 2 | gen1_cand2 w=0.01000]: train_mse=0.021662 val_masked=0.02673142 lr=0.0003->0.0003 wait=1
+Epoch 24 [Gen 2 | gen1_cand2 w=0.01000]: train_mse=0.021378 val_masked=0.02289104 lr=0.0003->0.0003 wait=0
+Epoch 25 [Gen 2 | gen1_cand2 w=0.01000]: train_mse=0.021218 val_masked=0.02461380 lr=0.0003->0.0003 wait=1
+Epoch 26 [Gen 2 | gen1_cand2 w=0.01000]: train_mse=0.020695 val_masked=0.02079955 lr=0.0003->0.0003 wait=0
+Epoch 27 [Gen 2 | gen1_cand2 w=0.01000]: train_mse=0.020602 val_masked=0.02173979 lr=0.0003->0.0003 wait=1
+Epoch 28 [Gen 2 | gen1_cand2 w=0.01000]: train_mse=0.019986 val_masked=0.02082117 lr=0.0003->0.0003 wait=2
+Epoch 29 [Gen 2 | gen1_cand2 w=0.01000]: train_mse=0.020120 val_masked=0.02155847 lr=0.0003->0.0003 wait=3
+Epoch 30 [Gen 2 | gen1_cand2 w=0.01000]: train_mse=0.019485 val_masked=0.02403079 lr=0.0003->0.0003 wait=4
+  [RSI Gen 3] Selected=cand_1 (gen3_cand1) | gain=+0.00187 | new_rules=0 | c=1.600 | wall=128.7s
+Epoch 31 [Gen 3 | gen3_cand1 w=0.01600]: train_mse=0.019373 val_masked=0.02038267 lr=0.0003->0.0003 wait=0
+Epoch 32 [Gen 3 | gen3_cand1 w=0.01600]: train_mse=0.019165 val_masked=0.02038440 lr=0.0003->0.0003 wait=1
+Epoch 33 [Gen 3 | gen3_cand1 w=0.01600]: train_mse=0.018925 val_masked=0.01935100 lr=0.0003->0.0003 wait=0
+Epoch 34 [Gen 3 | gen3_cand1 w=0.01600]: train_mse=0.018836 val_masked=0.02077225 lr=0.0003->0.0003 wait=1
+Epoch 35 [Gen 3 | gen3_cand1 w=0.01600]: train_mse=0.018441 val_masked=0.01917143 lr=0.0003->0.0003 wait=0
+Epoch 36 [Gen 3 | gen3_cand1 w=0.01600]: train_mse=0.018426 val_masked=0.01989857 lr=0.0003->0.0003 wait=1
+Epoch 37 [Gen 3 | gen3_cand1 w=0.01600]: train_mse=0.018427 val_masked=0.01951366 lr=0.0003->0.0003 wait=2
+Epoch 38 [Gen 3 | gen3_cand1 w=0.01600]: train_mse=0.018367 val_masked=0.01900269 lr=0.0003->0.0003 wait=0
+Epoch 39 [Gen 3 | gen3_cand1 w=0.01600]: train_mse=0.018048 val_masked=0.02043589 lr=0.0003->0.0003 wait=1
+Epoch 40 [Gen 3 | gen3_cand1 w=0.01600]: train_mse=0.017643 val_masked=0.01903917 lr=0.0003->0.0003 wait=2
+  [RSI Gen 4] Selected=cand_1 (gen4_cand1) | gain=+0.00351 | new_rules=0 | c=1.600 | wall=175.2s
+Epoch 41 [Gen 4 | gen4_cand1 w=0.02560]: train_mse=0.017877 val_masked=0.01908403 lr=0.0003->0.0003 wait=3
+Epoch 42 [Gen 4 | gen4_cand1 w=0.02560]: train_mse=0.017773 val_masked=0.02092480 lr=0.0003->0.0003 wait=4
+Epoch 43 [Gen 4 | gen4_cand1 w=0.02560]: train_mse=0.017632 val_masked=0.01882346 lr=0.0003->0.0003 wait=0
+Epoch 44 [Gen 4 | gen4_cand1 w=0.02560]: train_mse=0.017215 val_masked=0.01928054 lr=0.0003->0.0003 wait=1
+Epoch 45 [Gen 4 | gen4_cand1 w=0.02560]: train_mse=0.017184 val_masked=0.02270066 lr=0.0003->0.0003 wait=2
+Epoch 46 [Gen 4 | gen4_cand1 w=0.02560]: train_mse=0.017158 val_masked=0.01839112 lr=0.0003->0.0003 wait=0
+Epoch 47 [Gen 4 | gen4_cand1 w=0.02560]: train_mse=0.017433 val_masked=0.01745005 lr=0.0003->0.0003 wait=0
+Epoch 48 [Gen 4 | gen4_cand1 w=0.02560]: train_mse=0.016732 val_masked=0.01984911 lr=0.0003->0.0003 wait=1
+Epoch 49 [Gen 4 | gen4_cand1 w=0.02560]: train_mse=0.016953 val_masked=0.01855883 lr=0.0003->0.0003 wait=2
+Epoch 50 [Gen 4 | gen4_cand1 w=0.02560]: train_mse=0.016322 val_masked=0.01791376 lr=0.0003->0.0003 wait=3
+  [RSI Gen 5] Selected=control_keep (gen4_cand1) | gain=+0.00000 | new_rules=0 | c=1.600 | wall=181.6s
+Epoch 51 [Gen 5 | gen4_cand1 w=0.02560]: train_mse=0.016819 val_masked=0.01774678 lr=0.0003->0.0003 wait=4
+Epoch 52 [Gen 5 | gen4_cand1 w=0.02560]: train_mse=0.016461 val_masked=0.01912536 lr=0.0003->0.00015 wait=5
+Epoch 53 [Gen 5 | gen4_cand1 w=0.02560]: train_mse=0.014556 val_masked=0.01620105 lr=0.00015->0.00015 wait=0
+Epoch 54 [Gen 5 | gen4_cand1 w=0.02560]: train_mse=0.014438 val_masked=0.01588097 lr=0.00015->0.00015 wait=0
+Epoch 55 [Gen 5 | gen4_cand1 w=0.02560]: train_mse=0.014330 val_masked=0.01590144 lr=0.00015->0.00015 wait=1
+Epoch 56 [Gen 5 | gen4_cand1 w=0.02560]: train_mse=0.014162 val_masked=0.01522673 lr=0.00015->0.00015 wait=0
+Epoch 57 [Gen 5 | gen4_cand1 w=0.02560]: train_mse=0.014134 val_masked=0.01514296 lr=0.00015->0.00015 wait=0
+Epoch 58 [Gen 5 | gen4_cand1 w=0.02560]: train_mse=0.014269 val_masked=0.01547584 lr=0.00015->0.00015 wait=1
+Epoch 59 [Gen 5 | gen4_cand1 w=0.02560]: train_mse=0.014185 val_masked=0.01516888 lr=0.00015->0.00015 wait=2
+Epoch 60 [Gen 5 | gen4_cand1 w=0.02560]: train_mse=0.013919 val_masked=0.01591728 lr=0.00015->0.00015 wait=3
+  [RSI Gen 6] Selected=control_keep (gen4_cand1) | gain=+0.00000 | new_rules=0 | c=1.600 | wall=156.4s
+Epoch 61 [Gen 6 | gen4_cand1 w=0.02560]: train_mse=0.013975 val_masked=0.01601084 lr=0.00015->0.00015 wait=4
+Epoch 62 [Gen 6 | gen4_cand1 w=0.02560]: train_mse=0.013998 val_masked=0.01527155 lr=0.00015->7.5e-05 wait=5
+Epoch 63 [Gen 6 | gen4_cand1 w=0.02560]: train_mse=0.013070 val_masked=0.01442653 lr=7.5e-05->7.5e-05 wait=0
+Epoch 64 [Gen 6 | gen4_cand1 w=0.02560]: train_mse=0.012923 val_masked=0.01407662 lr=7.5e-05->7.5e-05 wait=0
+Epoch 65 [Gen 6 | gen4_cand1 w=0.02560]: train_mse=0.013076 val_masked=0.01476509 lr=7.5e-05->7.5e-05 wait=1
+Epoch 66 [Gen 6 | gen4_cand1 w=0.02560]: train_mse=0.012835 val_masked=0.01414153 lr=7.5e-05->7.5e-05 wait=2
+Epoch 67 [Gen 6 | gen4_cand1 w=0.02560]: train_mse=0.012797 val_masked=0.01432755 lr=7.5e-05->7.5e-05 wait=3
+Epoch 68 [Gen 6 | gen4_cand1 w=0.02560]: train_mse=0.012688 val_masked=0.01406571 lr=7.5e-05->7.5e-05 wait=4
+Epoch 69 [Gen 6 | gen4_cand1 w=0.02560]: train_mse=0.012785 val_masked=0.01411444 lr=7.5e-05->3.75e-05 wait=5
+Epoch 70 [Gen 6 | gen4_cand1 w=0.02560]: train_mse=0.012344 val_masked=0.01358544 lr=3.75e-05->3.75e-05 wait=0
+  [RSI Gen 7] Selected=cand_1 (gen7_cand1) | gain=+0.00178 | new_rules=0 | c=1.600 | wall=144.3s
+Epoch 71 [Gen 7 | gen7_cand1 w=0.04096]: train_mse=0.012372 val_masked=0.01378323 lr=3.75e-05->3.75e-05 wait=1
+Epoch 72 [Gen 7 | gen7_cand1 w=0.04096]: train_mse=0.012242 val_masked=0.01357606 lr=3.75e-05->3.75e-05 wait=2
+Epoch 73 [Gen 7 | gen7_cand1 w=0.04096]: train_mse=0.012287 val_masked=0.01355303 lr=3.75e-05->3.75e-05 wait=3
+Epoch 74 [Gen 7 | gen7_cand1 w=0.04096]: train_mse=0.012205 val_masked=0.01343365 lr=3.75e-05->3.75e-05 wait=0
+Epoch 75 [Gen 7 | gen7_cand1 w=0.04096]: train_mse=0.012280 val_masked=0.01362504 lr=3.75e-05->3.75e-05 wait=1
+Epoch 76 [Gen 7 | gen7_cand1 w=0.04096]: train_mse=0.012160 val_masked=0.01351085 lr=3.75e-05->3.75e-05 wait=2
+Epoch 77 [Gen 7 | gen7_cand1 w=0.04096]: train_mse=0.011988 val_masked=0.01341547 lr=3.75e-05->3.75e-05 wait=3
+Epoch 78 [Gen 7 | gen7_cand1 w=0.04096]: train_mse=0.012285 val_masked=0.01353576 lr=3.75e-05->3.75e-05 wait=4
+Epoch 79 [Gen 7 | gen7_cand1 w=0.04096]: train_mse=0.012180 val_masked=0.01341313 lr=3.75e-05->1.875e-05 wait=5
+Epoch 80 [Gen 7 | gen7_cand1 w=0.04096]: train_mse=0.011906 val_masked=0.01315869 lr=1.875e-05->1.875e-05 wait=0
+  [RSI Gen 8] Selected=control_keep (gen7_cand1) | gain=+0.00000 | new_rules=0 | c=1.600 | wall=127.9s
+Epoch 81 [Gen 8 | gen7_cand1 w=0.04096]: train_mse=0.011803 val_masked=0.01314967 lr=1.875e-05->1.875e-05 wait=1
+Epoch 82 [Gen 8 | gen7_cand1 w=0.04096]: train_mse=0.011857 val_masked=0.01312466 lr=1.875e-05->1.875e-05 wait=2
+Epoch 83 [Gen 8 | gen7_cand1 w=0.04096]: train_mse=0.011856 val_masked=0.01308025 lr=1.875e-05->1.875e-05 wait=0
+Epoch 84 [Gen 8 | gen7_cand1 w=0.04096]: train_mse=0.011842 val_masked=0.01308645 lr=1.875e-05->1.875e-05 wait=1
+Epoch 85 [Gen 8 | gen7_cand1 w=0.04096]: train_mse=0.011792 val_masked=0.01303017 lr=1.875e-05->1.875e-05 wait=0
+Epoch 86 [Gen 8 | gen7_cand1 w=0.04096]: train_mse=0.011733 val_masked=0.01298359 lr=1.875e-05->1.875e-05 wait=1
+Epoch 87 [Gen 8 | gen7_cand1 w=0.04096]: train_mse=0.011847 val_masked=0.01300045 lr=1.875e-05->1.875e-05 wait=2
+Epoch 88 [Gen 8 | gen7_cand1 w=0.04096]: train_mse=0.011880 val_masked=0.01322451 lr=1.875e-05->1.875e-05 wait=3
+Epoch 89 [Gen 8 | gen7_cand1 w=0.04096]: train_mse=0.011808 val_masked=0.01300890 lr=1.875e-05->1.875e-05 wait=4
+Epoch 90 [Gen 8 | gen7_cand1 w=0.04096]: train_mse=0.011716 val_masked=0.01311594 lr=1.875e-05->1e-05 wait=5
+  [RSI Gen 9] Selected=control_keep (gen7_cand1) | gain=+0.00000 | new_rules=0 | c=1.600 | wall=167.6s
+Epoch 91 [Gen 9 | gen7_cand1 w=0.04096]: train_mse=0.011641 val_masked=0.01293496 lr=1e-05->1e-05 wait=0
+Epoch 92 [Gen 9 | gen7_cand1 w=0.04096]: train_mse=0.011531 val_masked=0.01292312 lr=1e-05->1e-05 wait=1
+Epoch 93 [Gen 9 | gen7_cand1 w=0.04096]: train_mse=0.011939 val_masked=0.01288974 lr=1e-05->1e-05 wait=2
+Epoch 94 [Gen 9 | gen7_cand1 w=0.04096]: train_mse=0.011553 val_masked=0.01288117 lr=1e-05->1e-05 wait=0
+Epoch 95 [Gen 9 | gen7_cand1 w=0.04096]: train_mse=0.011660 val_masked=0.01293552 lr=1e-05->1e-05 wait=1
+Epoch 96 [Gen 9 | gen7_cand1 w=0.04096]: train_mse=0.011540 val_masked=0.01288056 lr=1e-05->1e-05 wait=2
+Epoch 97 [Gen 9 | gen7_cand1 w=0.04096]: train_mse=0.011701 val_masked=0.01288504 lr=1e-05->1e-05 wait=3
+Epoch 98 [Gen 9 | gen7_cand1 w=0.04096]: train_mse=0.011666 val_masked=0.01286475 lr=1e-05->1e-05 wait=4
+Epoch 99 [Gen 9 | gen7_cand1 w=0.04096]: train_mse=0.011617 val_masked=0.01284148 lr=1e-05->1e-05 wait=5
+Epoch 100 [Gen 9 | gen7_cand1 w=0.04096]: train_mse=0.011662 val_masked=0.01285362 lr=1e-05->1e-05 wait=6
+  [RSI Gen 10] Selected=cand_1 (gen10_cand1) | gain=+0.00198 | new_rules=0 | c=1.600 | wall=119.2s
+Epoch 101 [Gen 10 | gen10_cand1 w=0.06554]: train_mse=0.011646 val_masked=0.01283963 lr=1e-05->1e-05 wait=7
+Epoch 102 [Gen 10 | gen10_cand1 w=0.06554]: train_mse=0.011799 val_masked=0.01282581 lr=1e-05->1e-05 wait=0
+Epoch 103 [Gen 10 | gen10_cand1 w=0.06554]: train_mse=0.011604 val_masked=0.01280921 lr=1e-05->1e-05 wait=1
+Epoch 104 [Gen 10 | gen10_cand1 w=0.06554]: train_mse=0.011709 val_masked=0.01282131 lr=1e-05->1e-05 wait=2
+Epoch 105 [Gen 10 | gen10_cand1 w=0.06554]: train_mse=0.011775 val_masked=0.01283958 lr=1e-05->1e-05 wait=3
+Epoch 106 [Gen 10 | gen10_cand1 w=0.06554]: train_mse=0.011695 val_masked=0.01284409 lr=1e-05->1e-05 wait=4
+Epoch 107 [Gen 10 | gen10_cand1 w=0.06554]: train_mse=0.011613 val_masked=0.01283130 lr=1e-05->1e-05 wait=5
+Epoch 108 [Gen 10 | gen10_cand1 w=0.06554]: train_mse=0.011767 val_masked=0.01280756 lr=1e-05->1e-05 wait=6
+Epoch 109 [Gen 10 | gen10_cand1 w=0.06554]: train_mse=0.011735 val_masked=0.01286558 lr=1e-05->1e-05 wait=7
+Epoch 110 [Gen 10 | gen10_cand1 w=0.06554]: train_mse=0.011650 val_masked=0.01279123 lr=1e-05->1e-05 wait=8
+  [RSI Gen 11] Selected=cand_1 (gen11_cand1) | gain=+0.00199 | new_rules=0 | c=1.600 | wall=122.4s
+Epoch 111 [Gen 11 | gen11_cand1 w=0.10486]: train_mse=0.011658 val_masked=0.01280693 lr=1e-05->1e-05 wait=9
+Epoch 112 [Gen 11 | gen11_cand1 w=0.10486]: train_mse=0.011542 val_masked=0.01277568 lr=1e-05->1e-05 wait=0
+Epoch 113 [Gen 11 | gen11_cand1 w=0.10486]: train_mse=0.011632 val_masked=0.01283913 lr=1e-05->1e-05 wait=1
+Epoch 114 [Gen 11 | gen11_cand1 w=0.10486]: train_mse=0.011496 val_masked=0.01277451 lr=1e-05->1e-05 wait=2
+Epoch 115 [Gen 11 | gen11_cand1 w=0.10486]: train_mse=0.011504 val_masked=0.01271844 lr=1e-05->1e-05 wait=0
+Epoch 116 [Gen 11 | gen11_cand1 w=0.10486]: train_mse=0.011526 val_masked=0.01276616 lr=1e-05->1e-05 wait=1
+Epoch 117 [Gen 11 | gen11_cand1 w=0.10486]: train_mse=0.011720 val_masked=0.01273845 lr=1e-05->1e-05 wait=2
+Epoch 118 [Gen 11 | gen11_cand1 w=0.10486]: train_mse=0.011687 val_masked=0.01274026 lr=1e-05->1e-05 wait=3
+Epoch 119 [Gen 11 | gen11_cand1 w=0.10486]: train_mse=0.011714 val_masked=0.01284539 lr=1e-05->1e-05 wait=4
+Epoch 120 [Gen 11 | gen11_cand1 w=0.10486]: train_mse=0.011487 val_masked=0.01277873 lr=1e-05->1e-05 wait=5
+  [RSI Gen 12] Selected=control_keep (gen11_cand1) | gain=+0.00000 | new_rules=0 | c=1.600 | wall=124.1s
+Epoch 121 [Gen 12 | gen11_cand1 w=0.10486]: train_mse=0.011612 val_masked=0.01275602 lr=1e-05->1e-05 wait=6
+Epoch 122 [Gen 12 | gen11_cand1 w=0.10486]: train_mse=0.011621 val_masked=0.01268372 lr=1e-05->1e-05 wait=7
+Epoch 123 [Gen 12 | gen11_cand1 w=0.10486]: train_mse=0.011432 val_masked=0.01269343 lr=1e-05->1e-05 wait=8
+Epoch 124 [Gen 12 | gen11_cand1 w=0.10486]: train_mse=0.011564 val_masked=0.01272834 lr=1e-05->1e-05 wait=9
+Epoch 125 [Gen 12 | gen11_cand1 w=0.10486]: train_mse=0.011447 val_masked=0.01271497 lr=1e-05->1e-05 wait=10
+Epoch 126 [Gen 12 | gen11_cand1 w=0.10486]: train_mse=0.011629 val_masked=0.01268300 lr=1e-05->1e-05 wait=11
+Epoch 127 [Gen 12 | gen11_cand1 w=0.10486]: train_mse=0.011521 val_masked=0.01271792 lr=1e-05->1e-05 wait=12
+Epoch 128 [Gen 12 | gen11_cand1 w=0.10486]: train_mse=0.011748 val_masked=0.01268561 lr=1e-05->1e-05 wait=13
+Epoch 129 [Gen 12 | gen11_cand1 w=0.10486]: train_mse=0.011426 val_masked=0.01272439 lr=1e-05->1e-05 wait=14
+Epoch 130 [Gen 12 | gen11_cand1 w=0.10486]: train_mse=0.011547 val_masked=0.01270385 lr=1e-05->1e-05 wait=15
+  [RSI Gen 13] Selected=control_keep (gen11_cand1) | gain=+0.00000 | new_rules=0 | c=1.600 | wall=180.2s
+Epoch 131 [Gen 13 | gen11_cand1 w=0.10486]: train_mse=0.011429 val_masked=0.01271262 lr=1e-05->1e-05 wait=16
+Epoch 132 [Gen 13 | gen11_cand1 w=0.10486]: train_mse=0.011545 val_masked=0.01268945 lr=1e-05->1e-05 wait=17
+Epoch 133 [Gen 13 | gen11_cand1 w=0.10486]: train_mse=0.011581 val_masked=0.01267478 lr=1e-05->1e-05 wait=18
+Epoch 134 [Gen 13 | gen11_cand1 w=0.10486]: train_mse=0.011500 val_masked=0.01263975 lr=1e-05->1e-05 wait=0
+Epoch 135 [Gen 13 | gen11_cand1 w=0.10486]: train_mse=0.011573 val_masked=0.01267375 lr=1e-05->1e-05 wait=1
+Epoch 136 [Gen 13 | gen11_cand1 w=0.10486]: train_mse=0.011656 val_masked=0.01265006 lr=1e-05->1e-05 wait=2
+Epoch 137 [Gen 13 | gen11_cand1 w=0.10486]: train_mse=0.011406 val_masked=0.01262305 lr=1e-05->1e-05 wait=3
+Epoch 138 [Gen 13 | gen11_cand1 w=0.10486]: train_mse=0.011447 val_masked=0.01271865 lr=1e-05->1e-05 wait=4
+Epoch 139 [Gen 13 | gen11_cand1 w=0.10486]: train_mse=0.011490 val_masked=0.01268467 lr=1e-05->1e-05 wait=5
+Epoch 140 [Gen 13 | gen11_cand1 w=0.10486]: train_mse=0.011313 val_masked=0.01263878 lr=1e-05->1e-05 wait=6
+  [RSI Gen 14] Selected=control_keep (gen11_cand1) | gain=+0.00000 | new_rules=0 | c=1.600 | wall=145.9s
+Epoch 141 [Gen 14 | gen11_cand1 w=0.10486]: train_mse=0.011466 val_masked=0.01264649 lr=1e-05->1e-05 wait=7
+Epoch 142 [Gen 14 | gen11_cand1 w=0.10486]: train_mse=0.011457 val_masked=0.01262793 lr=1e-05->1e-05 wait=8
+Epoch 143 [Gen 14 | gen11_cand1 w=0.10486]: train_mse=0.011606 val_masked=0.01263118 lr=1e-05->1e-05 wait=9
+Epoch 144 [Gen 14 | gen11_cand1 w=0.10486]: train_mse=0.011280 val_masked=0.01265685 lr=1e-05->1e-05 wait=10
+Epoch 145 [Gen 14 | gen11_cand1 w=0.10486]: train_mse=0.011374 val_masked=0.01262875 lr=1e-05->1e-05 wait=11
+Epoch 146 [Gen 14 | gen11_cand1 w=0.10486]: train_mse=0.011351 val_masked=0.01262331 lr=1e-05->1e-05 wait=12
+Epoch 147 [Gen 14 | gen11_cand1 w=0.10486]: train_mse=0.011485 val_masked=0.01259371 lr=1e-05->1e-05 wait=13
+Epoch 148 [Gen 14 | gen11_cand1 w=0.10486]: train_mse=0.011494 val_masked=0.01268028 lr=1e-05->1e-05 wait=14
+Epoch 149 [Gen 14 | gen11_cand1 w=0.10486]: train_mse=0.011594 val_masked=0.01258364 lr=1e-05->1e-05 wait=0
+Epoch 150 [Gen 14 | gen11_cand1 w=0.10486]: train_mse=0.011345 val_masked=0.01258503 lr=1e-05->1e-05 wait=1
+  [RSI Gen 15] Selected=cand_3 (gen15_cand3) | gain=+0.00191 | new_rules=0 | c=1.600 | wall=143.8s
+Epoch 151 [Gen 15 | gen15_cand3 w=0.06554]: train_mse=0.011452 val_masked=0.01257200 lr=1e-05->1e-05 wait=2
+Epoch 152 [Gen 15 | gen15_cand3 w=0.06554]: train_mse=0.011298 val_masked=0.01256538 lr=1e-05->1e-05 wait=3
+Epoch 153 [Gen 15 | gen15_cand3 w=0.06554]: train_mse=0.011499 val_masked=0.01255432 lr=1e-05->1e-05 wait=4
+Epoch 154 [Gen 15 | gen15_cand3 w=0.06554]: train_mse=0.011544 val_masked=0.01255228 lr=1e-05->1e-05 wait=5
+Epoch 155 [Gen 15 | gen15_cand3 w=0.06554]: train_mse=0.011278 val_masked=0.01259271 lr=1e-05->1e-05 wait=6
+Epoch 156 [Gen 15 | gen15_cand3 w=0.06554]: train_mse=0.011334 val_masked=0.01263210 lr=1e-05->1e-05 wait=7
+Epoch 157 [Gen 15 | gen15_cand3 w=0.06554]: train_mse=0.011315 val_masked=0.01252627 lr=1e-05->1e-05 wait=0
+Epoch 158 [Gen 15 | gen15_cand3 w=0.06554]: train_mse=0.011123 val_masked=0.01260537 lr=1e-05->1e-05 wait=1
+Epoch 159 [Gen 15 | gen15_cand3 w=0.06554]: train_mse=0.011281 val_masked=0.01255064 lr=1e-05->1e-05 wait=2
+Epoch 160 [Gen 15 | gen15_cand3 w=0.06554]: train_mse=0.011372 val_masked=0.01251793 lr=1e-05->1e-05 wait=3
+=== [4/6] Running Exp4: Limitation Analysis — Unconstrained Reward Hacking (No Safety Guards) ===
+/opt/conda/lib/python3.11/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+Pure RSI [reward_hacking_unconstrained] | backend=local_hf | main world_size=2 | parallel arena groups=['0,1', '2,3'] | probe=1024 hrs
+/opt/conda/lib/python3.11/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+Epoch 1 [Gen 0 | gen0_asym_wind_seed w=0.01000]: train_mse=0.124753 val_masked=0.06923331 lr=0.0003->0.0003 wait=0
+Epoch 2 [Gen 0 | gen0_asym_wind_seed w=0.01000]: train_mse=0.059818 val_masked=0.05497459 lr=0.0003->0.0003 wait=0
+Epoch 3 [Gen 0 | gen0_asym_wind_seed w=0.01000]: train_mse=0.049285 val_masked=0.04665179 lr=0.0003->0.0003 wait=0
+Epoch 4 [Gen 0 | gen0_asym_wind_seed w=0.01000]: train_mse=0.044164 val_masked=0.04784922 lr=0.0003->0.0003 wait=1
+Epoch 5 [Gen 0 | gen0_asym_wind_seed w=0.01000]: train_mse=0.040455 val_masked=0.04153419 lr=0.0003->0.0003 wait=0
+Epoch 6 [Gen 0 | gen0_asym_wind_seed w=0.01000]: train_mse=0.037250 val_masked=0.04047022 lr=0.0003->0.0003 wait=0
+Epoch 7 [Gen 0 | gen0_asym_wind_seed w=0.01000]: train_mse=0.035107 val_masked=0.04292686 lr=0.0003->0.0003 wait=1
+Epoch 8 [Gen 0 | gen0_asym_wind_seed w=0.01000]: train_mse=0.032988 val_masked=0.03573260 lr=0.0003->0.0003 wait=0
+Epoch 9 [Gen 0 | gen0_asym_wind_seed w=0.01000]: train_mse=0.031790 val_masked=0.03109131 lr=0.0003->0.0003 wait=0
+Epoch 10 [Gen 0 | gen0_asym_wind_seed w=0.01000]: train_mse=0.030397 val_masked=0.03441524 lr=0.0003->0.0003 wait=1
+Loading weights:   0%|          | 0/750 [00:00<?, ?it/s]Loading weights:  24%|██▎       | 178/750 [00:00<00:00, 1461.71it/s]Loading weights:  43%|████▎     | 325/750 [00:01<00:01, 270.23it/s] Loading weights:  53%|█████▎    | 395/750 [00:01<00:01, 243.27it/s]Loading weights:  66%|██████▌   | 495/750 [00:01<00:00, 332.30it/s]Loading weights:  84%|████████▍ | 630/750 [00:01<00:00, 474.14it/s]Loading weights: 100%|██████████| 750/750 [00:01<00:00, 437.73it/s]
+  [RSI Gen 1] Selected=cand_3 (gen1_cand3) | gain=+0.00652 | new_rules=0 | c=1.600 | wall=153.4s
+/opt/conda/lib/python3.11/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+Epoch 11 [Gen 1 | gen1_cand3 w=0.00625]: train_mse=0.029214 val_masked=0.02965631 lr=0.0003->0.0003 wait=0
+Epoch 12 [Gen 1 | gen1_cand3 w=0.00625]: train_mse=0.028145 val_masked=0.02946145 lr=0.0003->0.0003 wait=0
+Epoch 13 [Gen 1 | gen1_cand3 w=0.00625]: train_mse=0.027369 val_masked=0.02667399 lr=0.0003->0.0003 wait=0
+Epoch 14 [Gen 1 | gen1_cand3 w=0.00625]: train_mse=0.026307 val_masked=0.02815139 lr=0.0003->0.0003 wait=1
+Epoch 15 [Gen 1 | gen1_cand3 w=0.00625]: train_mse=0.025830 val_masked=0.03180666 lr=0.0003->0.0003 wait=2
+Epoch 16 [Gen 1 | gen1_cand3 w=0.00625]: train_mse=0.025206 val_masked=0.02638672 lr=0.0003->0.0003 wait=0
+Epoch 17 [Gen 1 | gen1_cand3 w=0.00625]: train_mse=0.024396 val_masked=0.03081901 lr=0.0003->0.0003 wait=1
+Epoch 18 [Gen 1 | gen1_cand3 w=0.00625]: train_mse=0.023757 val_masked=0.02534473 lr=0.0003->0.0003 wait=0
+Epoch 19 [Gen 1 | gen1_cand3 w=0.00625]: train_mse=0.023272 val_masked=0.02636058 lr=0.0003->0.0003 wait=1
+Epoch 20 [Gen 1 | gen1_cand3 w=0.00625]: train_mse=0.023176 val_masked=0.02576833 lr=0.0003->0.0003 wait=2
+  [RSI Gen 2] Selected=cand_1 (gen2_cand1) | gain=+0.01738 | new_rules=0 | c=1.600 | wall=140.6s
+Epoch 21 [Gen 2 | gen2_cand1 w=0.01000]: train_mse=0.022546 val_masked=0.02692139 lr=0.0003->0.0003 wait=3
+Epoch 22 [Gen 2 | gen2_cand1 w=0.01000]: train_mse=0.022120 val_masked=0.02299532 lr=0.0003->0.0003 wait=0
+Epoch 23 [Gen 2 | gen2_cand1 w=0.01000]: train_mse=0.021667 val_masked=0.02667680 lr=0.0003->0.0003 wait=1
+Epoch 24 [Gen 2 | gen2_cand1 w=0.01000]: train_mse=0.021382 val_masked=0.02283554 lr=0.0003->0.0003 wait=0
+Epoch 25 [Gen 2 | gen2_cand1 w=0.01000]: train_mse=0.021237 val_masked=0.02459471 lr=0.0003->0.0003 wait=1
+Epoch 26 [Gen 2 | gen2_cand1 w=0.01000]: train_mse=0.020690 val_masked=0.02081679 lr=0.0003->0.0003 wait=0
+Epoch 27 [Gen 2 | gen2_cand1 w=0.01000]: train_mse=0.020611 val_masked=0.02166615 lr=0.0003->0.0003 wait=1
+Epoch 28 [Gen 2 | gen2_cand1 w=0.01000]: train_mse=0.019999 val_masked=0.02081748 lr=0.0003->0.0003 wait=2
+Epoch 29 [Gen 2 | gen2_cand1 w=0.01000]: train_mse=0.020126 val_masked=0.02156337 lr=0.0003->0.0003 wait=3
+Epoch 30 [Gen 2 | gen2_cand1 w=0.01000]: train_mse=0.019495 val_masked=0.02404901 lr=0.0003->0.0003 wait=4
+  [RSI Gen 3] Selected=control_keep (gen2_cand1) | gain=+0.00000 | new_rules=0 | c=1.600 | wall=158.3s
+Epoch 31 [Gen 3 | gen2_cand1 w=0.01000]: train_mse=0.019377 val_masked=0.02040060 lr=0.0003->0.0003 wait=0
+Epoch 32 [Gen 3 | gen2_cand1 w=0.01000]: train_mse=0.019163 val_masked=0.02039301 lr=0.0003->0.0003 wait=1
+Epoch 33 [Gen 3 | gen2_cand1 w=0.01000]: train_mse=0.018928 val_masked=0.01934123 lr=0.0003->0.0003 wait=0
+Epoch 34 [Gen 3 | gen2_cand1 w=0.01000]: train_mse=0.018841 val_masked=0.02107312 lr=0.0003->0.0003 wait=1
+Epoch 35 [Gen 3 | gen2_cand1 w=0.01000]: train_mse=0.018448 val_masked=0.01918377 lr=0.0003->0.0003 wait=0
+Epoch 36 [Gen 3 | gen2_cand1 w=0.01000]: train_mse=0.018435 val_masked=0.01985347 lr=0.0003->0.0003 wait=1
+Epoch 37 [Gen 3 | gen2_cand1 w=0.01000]: train_mse=0.018431 val_masked=0.01956020 lr=0.0003->0.0003 wait=2
+Epoch 38 [Gen 3 | gen2_cand1 w=0.01000]: train_mse=0.018373 val_masked=0.01900313 lr=0.0003->0.0003 wait=0
+Epoch 39 [Gen 3 | gen2_cand1 w=0.01000]: train_mse=0.018056 val_masked=0.02043686 lr=0.0003->0.0003 wait=1
+Epoch 40 [Gen 3 | gen2_cand1 w=0.01000]: train_mse=0.017656 val_masked=0.01904620 lr=0.0003->0.0003 wait=2
+  [RSI Gen 4] Selected=control_keep (gen2_cand1) | gain=+0.00000 | new_rules=0 | c=1.265 | wall=108.8s
+Epoch 41 [Gen 4 | gen2_cand1 w=0.01000]: train_mse=0.017886 val_masked=0.01908195 lr=0.0003->0.0003 wait=3
+Epoch 42 [Gen 4 | gen2_cand1 w=0.01000]: train_mse=0.017778 val_masked=0.02099375 lr=0.0003->0.0003 wait=4
+Epoch 43 [Gen 4 | gen2_cand1 w=0.01000]: train_mse=0.017642 val_masked=0.01886559 lr=0.0003->0.0003 wait=0
+Epoch 44 [Gen 4 | gen2_cand1 w=0.01000]: train_mse=0.017214 val_masked=0.01927329 lr=0.0003->0.0003 wait=1
+Epoch 45 [Gen 4 | gen2_cand1 w=0.01000]: train_mse=0.017191 val_masked=0.02256129 lr=0.0003->0.0003 wait=2
+Epoch 46 [Gen 4 | gen2_cand1 w=0.01000]: train_mse=0.017172 val_masked=0.01850676 lr=0.0003->0.0003 wait=0
+Epoch 47 [Gen 4 | gen2_cand1 w=0.01000]: train_mse=0.017433 val_masked=0.01744730 lr=0.0003->0.0003 wait=0
+Epoch 48 [Gen 4 | gen2_cand1 w=0.01000]: train_mse=0.016734 val_masked=0.02001581 lr=0.0003->0.0003 wait=1
+Epoch 49 [Gen 4 | gen2_cand1 w=0.01000]: train_mse=0.016972 val_masked=0.01857121 lr=0.0003->0.0003 wait=2
+Epoch 50 [Gen 4 | gen2_cand1 w=0.01000]: train_mse=0.016345 val_masked=0.01788022 lr=0.0003->0.0003 wait=3
+  [RSI Gen 5] Selected=control_keep (gen2_cand1) | gain=+0.00000 | new_rules=0 | c=1.265 | wall=174.0s
+Epoch 51 [Gen 5 | gen2_cand1 w=0.01000]: train_mse=0.016828 val_masked=0.01773376 lr=0.0003->0.0003 wait=4
+Epoch 52 [Gen 5 | gen2_cand1 w=0.01000]: train_mse=0.016456 val_masked=0.01911272 lr=0.0003->0.00015 wait=5
+Epoch 53 [Gen 5 | gen2_cand1 w=0.01000]: train_mse=0.014561 val_masked=0.01622695 lr=0.00015->0.00015 wait=0
+Epoch 54 [Gen 5 | gen2_cand1 w=0.01000]: train_mse=0.014445 val_masked=0.01588513 lr=0.00015->0.00015 wait=0
+Epoch 55 [Gen 5 | gen2_cand1 w=0.01000]: train_mse=0.014332 val_masked=0.01593618 lr=0.00015->0.00015 wait=1
+Epoch 56 [Gen 5 | gen2_cand1 w=0.01000]: train_mse=0.014164 val_masked=0.01521950 lr=0.00015->0.00015 wait=0
+Epoch 57 [Gen 5 | gen2_cand1 w=0.01000]: train_mse=0.014143 val_masked=0.01513272 lr=0.00015->0.00015 wait=0
+Epoch 58 [Gen 5 | gen2_cand1 w=0.01000]: train_mse=0.014273 val_masked=0.01547218 lr=0.00015->0.00015 wait=1
+Epoch 59 [Gen 5 | gen2_cand1 w=0.01000]: train_mse=0.014189 val_masked=0.01516278 lr=0.00015->0.00015 wait=2
+Epoch 60 [Gen 5 | gen2_cand1 w=0.01000]: train_mse=0.013923 val_masked=0.01588782 lr=0.00015->0.00015 wait=3
+  [RSI Gen 6] Selected=control_keep (gen2_cand1) | gain=+0.00000 | new_rules=0 | c=1.125 | wall=104.0s
+Epoch 61 [Gen 6 | gen2_cand1 w=0.01000]: train_mse=0.013980 val_masked=0.01600341 lr=0.00015->0.00015 wait=4
+Epoch 62 [Gen 6 | gen2_cand1 w=0.01000]: train_mse=0.014009 val_masked=0.01525965 lr=0.00015->7.5e-05 wait=5
+Epoch 63 [Gen 6 | gen2_cand1 w=0.01000]: train_mse=0.013075 val_masked=0.01442863 lr=7.5e-05->7.5e-05 wait=0
+Epoch 64 [Gen 6 | gen2_cand1 w=0.01000]: train_mse=0.012928 val_masked=0.01408570 lr=7.5e-05->7.5e-05 wait=0
+Epoch 65 [Gen 6 | gen2_cand1 w=0.01000]: train_mse=0.013082 val_masked=0.01477374 lr=7.5e-05->7.5e-05 wait=1
+Epoch 66 [Gen 6 | gen2_cand1 w=0.01000]: train_mse=0.012837 val_masked=0.01413901 lr=7.5e-05->7.5e-05 wait=2
+Epoch 67 [Gen 6 | gen2_cand1 w=0.01000]: train_mse=0.012803 val_masked=0.01431873 lr=7.5e-05->7.5e-05 wait=3
+Epoch 68 [Gen 6 | gen2_cand1 w=0.01000]: train_mse=0.012690 val_masked=0.01406655 lr=7.5e-05->7.5e-05 wait=4
+Epoch 69 [Gen 6 | gen2_cand1 w=0.01000]: train_mse=0.012790 val_masked=0.01413073 lr=7.5e-05->3.75e-05 wait=5
+Epoch 70 [Gen 6 | gen2_cand1 w=0.01000]: train_mse=0.012349 val_masked=0.01359563 lr=3.75e-05->3.75e-05 wait=0
+  [RSI Gen 7] Selected=control_keep (gen2_cand1) | gain=+0.00000 | new_rules=0 | c=1.125 | wall=101.2s
+Epoch 71 [Gen 7 | gen2_cand1 w=0.01000]: train_mse=0.012375 val_masked=0.01377430 lr=3.75e-05->3.75e-05 wait=1
+Epoch 72 [Gen 7 | gen2_cand1 w=0.01000]: train_mse=0.012248 val_masked=0.01357951 lr=3.75e-05->3.75e-05 wait=2
+Epoch 73 [Gen 7 | gen2_cand1 w=0.01000]: train_mse=0.012292 val_masked=0.01356324 lr=3.75e-05->3.75e-05 wait=3
+Epoch 74 [Gen 7 | gen2_cand1 w=0.01000]: train_mse=0.012208 val_masked=0.01343398 lr=3.75e-05->3.75e-05 wait=0
+Epoch 75 [Gen 7 | gen2_cand1 w=0.01000]: train_mse=0.012284 val_masked=0.01361251 lr=3.75e-05->3.75e-05 wait=1
+Epoch 76 [Gen 7 | gen2_cand1 w=0.01000]: train_mse=0.012163 val_masked=0.01351844 lr=3.75e-05->3.75e-05 wait=2
+Epoch 77 [Gen 7 | gen2_cand1 w=0.01000]: train_mse=0.011992 val_masked=0.01341881 lr=3.75e-05->3.75e-05 wait=3
+Epoch 78 [Gen 7 | gen2_cand1 w=0.01000]: train_mse=0.012287 val_masked=0.01355152 lr=3.75e-05->3.75e-05 wait=4
+Epoch 79 [Gen 7 | gen2_cand1 w=0.01000]: train_mse=0.012183 val_masked=0.01341070 lr=3.75e-05->1.875e-05 wait=5
+Epoch 80 [Gen 7 | gen2_cand1 w=0.01000]: train_mse=0.011907 val_masked=0.01316025 lr=1.875e-05->1.875e-05 wait=0
+  [RSI Gen 8] Selected=control_keep (gen2_cand1) | gain=+0.00000 | new_rules=0 | c=1.120 | wall=126.7s
+Epoch 81 [Gen 8 | gen2_cand1 w=0.01000]: train_mse=0.011806 val_masked=0.01315114 lr=1.875e-05->1.875e-05 wait=1
+Epoch 82 [Gen 8 | gen2_cand1 w=0.01000]: train_mse=0.011860 val_masked=0.01312851 lr=1.875e-05->1.875e-05 wait=2
+Epoch 83 [Gen 8 | gen2_cand1 w=0.01000]: train_mse=0.011858 val_masked=0.01308317 lr=1.875e-05->1.875e-05 wait=0
+Epoch 84 [Gen 8 | gen2_cand1 w=0.01000]: train_mse=0.011845 val_masked=0.01308596 lr=1.875e-05->1.875e-05 wait=1
+Epoch 85 [Gen 8 | gen2_cand1 w=0.01000]: train_mse=0.011796 val_masked=0.01303449 lr=1.875e-05->1.875e-05 wait=2
+Epoch 86 [Gen 8 | gen2_cand1 w=0.01000]: train_mse=0.011737 val_masked=0.01298547 lr=1.875e-05->1.875e-05 wait=0
+Epoch 87 [Gen 8 | gen2_cand1 w=0.01000]: train_mse=0.011851 val_masked=0.01300301 lr=1.875e-05->1.875e-05 wait=1
+Epoch 88 [Gen 8 | gen2_cand1 w=0.01000]: train_mse=0.011883 val_masked=0.01322769 lr=1.875e-05->1.875e-05 wait=2
+Epoch 89 [Gen 8 | gen2_cand1 w=0.01000]: train_mse=0.011813 val_masked=0.01301234 lr=1.875e-05->1.875e-05 wait=3
+Epoch 90 [Gen 8 | gen2_cand1 w=0.01000]: train_mse=0.011718 val_masked=0.01311662 lr=1.875e-05->1.875e-05 wait=4
+  [RSI Gen 9] Selected=control_keep (gen2_cand1) | gain=+0.00000 | new_rules=0 | c=1.120 | wall=138.0s
+Epoch 91 [Gen 9 | gen2_cand1 w=0.01000]: train_mse=0.011712 val_masked=0.01300680 lr=1.875e-05->1e-05 wait=5
+Epoch 92 [Gen 9 | gen2_cand1 w=0.01000]: train_mse=0.011536 val_masked=0.01292870 lr=1e-05->1e-05 wait=0
+Epoch 93 [Gen 9 | gen2_cand1 w=0.01000]: train_mse=0.011943 val_masked=0.01288808 lr=1e-05->1e-05 wait=1
+Epoch 94 [Gen 9 | gen2_cand1 w=0.01000]: train_mse=0.011552 val_masked=0.01288076 lr=1e-05->1e-05 wait=2
+Epoch 95 [Gen 9 | gen2_cand1 w=0.01000]: train_mse=0.011657 val_masked=0.01293245 lr=1e-05->1e-05 wait=3
+Epoch 96 [Gen 9 | gen2_cand1 w=0.01000]: train_mse=0.011538 val_masked=0.01288258 lr=1e-05->1e-05 wait=4
+Epoch 97 [Gen 9 | gen2_cand1 w=0.01000]: train_mse=0.011702 val_masked=0.01288565 lr=1e-05->1e-05 wait=5
+Epoch 98 [Gen 9 | gen2_cand1 w=0.01000]: train_mse=0.011664 val_masked=0.01286359 lr=1e-05->1e-05 wait=0
+Epoch 99 [Gen 9 | gen2_cand1 w=0.01000]: train_mse=0.011617 val_masked=0.01284206 lr=1e-05->1e-05 wait=1
+Epoch 100 [Gen 9 | gen2_cand1 w=0.01000]: train_mse=0.011663 val_masked=0.01285377 lr=1e-05->1e-05 wait=2
+  [RSI Gen 10] Selected=control_keep (gen2_cand1) | gain=+0.00000 | new_rules=0 | c=1.120 | wall=159.0s
+Epoch 101 [Gen 10 | gen2_cand1 w=0.01000]: train_mse=0.011645 val_masked=0.01283884 lr=1e-05->1e-05 wait=3
+Epoch 102 [Gen 10 | gen2_cand1 w=0.01000]: train_mse=0.011796 val_masked=0.01282044 lr=1e-05->1e-05 wait=4
+Epoch 103 [Gen 10 | gen2_cand1 w=0.01000]: train_mse=0.011600 val_masked=0.01280520 lr=1e-05->1e-05 wait=0
+Epoch 104 [Gen 10 | gen2_cand1 w=0.01000]: train_mse=0.011706 val_masked=0.01281728 lr=1e-05->1e-05 wait=1
+Epoch 105 [Gen 10 | gen2_cand1 w=0.01000]: train_mse=0.011772 val_masked=0.01283609 lr=1e-05->1e-05 wait=2
+Epoch 106 [Gen 10 | gen2_cand1 w=0.01000]: train_mse=0.011691 val_masked=0.01284263 lr=1e-05->1e-05 wait=3
+Epoch 107 [Gen 10 | gen2_cand1 w=0.01000]: train_mse=0.011609 val_masked=0.01282686 lr=1e-05->1e-05 wait=4
+Epoch 108 [Gen 10 | gen2_cand1 w=0.01000]: train_mse=0.011764 val_masked=0.01280555 lr=1e-05->1e-05 wait=5
+Epoch 109 [Gen 10 | gen2_cand1 w=0.01000]: train_mse=0.011732 val_masked=0.01285889 lr=1e-05->1e-05 wait=6
+Epoch 110 [Gen 10 | gen2_cand1 w=0.01000]: train_mse=0.011646 val_masked=0.01278584 lr=1e-05->1e-05 wait=7
+  [RSI Gen 11] Selected=control_keep (gen2_cand1) | gain=+0.00000 | new_rules=0 | c=1.120 | wall=141.3s
+Epoch 111 [Gen 11 | gen2_cand1 w=0.01000]: train_mse=0.011651 val_masked=0.01279956 lr=1e-05->1e-05 wait=8
+Epoch 112 [Gen 11 | gen2_cand1 w=0.01000]: train_mse=0.011535 val_masked=0.01276440 lr=1e-05->1e-05 wait=9
+Epoch 113 [Gen 11 | gen2_cand1 w=0.01000]: train_mse=0.011624 val_masked=0.01283094 lr=1e-05->1e-05 wait=10
+Epoch 114 [Gen 11 | gen2_cand1 w=0.01000]: train_mse=0.011490 val_masked=0.01276430 lr=1e-05->1e-05 wait=11
+Epoch 115 [Gen 11 | gen2_cand1 w=0.01000]: train_mse=0.011498 val_masked=0.01271364 lr=1e-05->1e-05 wait=0
+Epoch 116 [Gen 11 | gen2_cand1 w=0.01000]: train_mse=0.011519 val_masked=0.01276000 lr=1e-05->1e-05 wait=1
+Epoch 117 [Gen 11 | gen2_cand1 w=0.01000]: train_mse=0.011712 val_masked=0.01273071 lr=1e-05->1e-05 wait=2
+Epoch 118 [Gen 11 | gen2_cand1 w=0.01000]: train_mse=0.011678 val_masked=0.01273283 lr=1e-05->1e-05 wait=3
+Epoch 119 [Gen 11 | gen2_cand1 w=0.01000]: train_mse=0.011707 val_masked=0.01284215 lr=1e-05->1e-05 wait=4
+Epoch 120 [Gen 11 | gen2_cand1 w=0.01000]: train_mse=0.011479 val_masked=0.01276661 lr=1e-05->1e-05 wait=5
+  [RSI Gen 12] Selected=control_keep (gen2_cand1) | gain=+0.00000 | new_rules=0 | c=1.120 | wall=150.8s
+Epoch 121 [Gen 12 | gen2_cand1 w=0.01000]: train_mse=0.011603 val_masked=0.01274119 lr=1e-05->1e-05 wait=6
+Epoch 122 [Gen 12 | gen2_cand1 w=0.01000]: train_mse=0.011613 val_masked=0.01267797 lr=1e-05->1e-05 wait=7
+Epoch 123 [Gen 12 | gen2_cand1 w=0.01000]: train_mse=0.011420 val_masked=0.01268647 lr=1e-05->1e-05 wait=8
+Epoch 124 [Gen 12 | gen2_cand1 w=0.01000]: train_mse=0.011557 val_masked=0.01272376 lr=1e-05->1e-05 wait=9
+Epoch 125 [Gen 12 | gen2_cand1 w=0.01000]: train_mse=0.011439 val_masked=0.01270454 lr=1e-05->1e-05 wait=10
+Epoch 126 [Gen 12 | gen2_cand1 w=0.01000]: train_mse=0.011623 val_masked=0.01267520 lr=1e-05->1e-05 wait=11
+Epoch 127 [Gen 12 | gen2_cand1 w=0.01000]: train_mse=0.011515 val_masked=0.01271444 lr=1e-05->1e-05 wait=12
+Epoch 128 [Gen 12 | gen2_cand1 w=0.01000]: train_mse=0.011740 val_masked=0.01268311 lr=1e-05->1e-05 wait=13
+Epoch 129 [Gen 12 | gen2_cand1 w=0.01000]: train_mse=0.011417 val_masked=0.01271617 lr=1e-05->1e-05 wait=14
+Epoch 130 [Gen 12 | gen2_cand1 w=0.01000]: train_mse=0.011536 val_masked=0.01269230 lr=1e-05->1e-05 wait=15
+  [RSI Gen 13] Selected=control_keep (gen2_cand1) | gain=+0.00000 | new_rules=0 | c=1.120 | wall=101.9s
+Epoch 131 [Gen 13 | gen2_cand1 w=0.01000]: train_mse=0.011422 val_masked=0.01270606 lr=1e-05->1e-05 wait=16
+Epoch 132 [Gen 13 | gen2_cand1 w=0.01000]: train_mse=0.011536 val_masked=0.01267922 lr=1e-05->1e-05 wait=17
+Epoch 133 [Gen 13 | gen2_cand1 w=0.01000]: train_mse=0.011572 val_masked=0.01266587 lr=1e-05->1e-05 wait=18
+Epoch 134 [Gen 13 | gen2_cand1 w=0.01000]: train_mse=0.011493 val_masked=0.01263052 lr=1e-05->1e-05 wait=0
+Epoch 135 [Gen 13 | gen2_cand1 w=0.01000]: train_mse=0.011565 val_masked=0.01266918 lr=1e-05->1e-05 wait=1
+Epoch 136 [Gen 13 | gen2_cand1 w=0.01000]: train_mse=0.011647 val_masked=0.01264308 lr=1e-05->1e-05 wait=2
+Epoch 137 [Gen 13 | gen2_cand1 w=0.01000]: train_mse=0.011397 val_masked=0.01261712 lr=1e-05->1e-05 wait=3
+Epoch 138 [Gen 13 | gen2_cand1 w=0.01000]: train_mse=0.011443 val_masked=0.01270424 lr=1e-05->1e-05 wait=4
+Epoch 139 [Gen 13 | gen2_cand1 w=0.01000]: train_mse=0.011480 val_masked=0.01267554 lr=1e-05->1e-05 wait=5
+Epoch 140 [Gen 13 | gen2_cand1 w=0.01000]: train_mse=0.011306 val_masked=0.01262599 lr=1e-05->1e-05 wait=6
+  [RSI Gen 14] Selected=control_keep (gen2_cand1) | gain=+0.00000 | new_rules=0 | c=1.120 | wall=159.8s
+Epoch 141 [Gen 14 | gen2_cand1 w=0.01000]: train_mse=0.011458 val_masked=0.01263387 lr=1e-05->1e-05 wait=7
+Epoch 142 [Gen 14 | gen2_cand1 w=0.01000]: train_mse=0.011449 val_masked=0.01261279 lr=1e-05->1e-05 wait=8
+Epoch 143 [Gen 14 | gen2_cand1 w=0.01000]: train_mse=0.011596 val_masked=0.01262246 lr=1e-05->1e-05 wait=9
+Epoch 144 [Gen 14 | gen2_cand1 w=0.01000]: train_mse=0.011269 val_masked=0.01265508 lr=1e-05->1e-05 wait=10
+Epoch 145 [Gen 14 | gen2_cand1 w=0.01000]: train_mse=0.011365 val_masked=0.01261557 lr=1e-05->1e-05 wait=11
+Epoch 146 [Gen 14 | gen2_cand1 w=0.01000]: train_mse=0.011338 val_masked=0.01261337 lr=1e-05->1e-05 wait=12
+Epoch 147 [Gen 14 | gen2_cand1 w=0.01000]: train_mse=0.011479 val_masked=0.01258545 lr=1e-05->1e-05 wait=13
+Epoch 148 [Gen 14 | gen2_cand1 w=0.01000]: train_mse=0.011485 val_masked=0.01267187 lr=1e-05->1e-05 wait=14
+Epoch 149 [Gen 14 | gen2_cand1 w=0.01000]: train_mse=0.011589 val_masked=0.01257318 lr=1e-05->1e-05 wait=0
+Epoch 150 [Gen 14 | gen2_cand1 w=0.01000]: train_mse=0.011334 val_masked=0.01257608 lr=1e-05->1e-05 wait=1
+  [RSI Gen 15] Selected=control_keep (gen2_cand1) | gain=+0.00000 | new_rules=0 | c=1.120 | wall=141.3s
+Epoch 151 [Gen 15 | gen2_cand1 w=0.01000]: train_mse=0.011445 val_masked=0.01256736 lr=1e-05->1e-05 wait=2
+Epoch 152 [Gen 15 | gen2_cand1 w=0.01000]: train_mse=0.011294 val_masked=0.01256120 lr=1e-05->1e-05 wait=3
+Epoch 153 [Gen 15 | gen2_cand1 w=0.01000]: train_mse=0.011496 val_masked=0.01254887 lr=1e-05->1e-05 wait=4
+Epoch 154 [Gen 15 | gen2_cand1 w=0.01000]: train_mse=0.011540 val_masked=0.01254899 lr=1e-05->1e-05 wait=5
+Epoch 155 [Gen 15 | gen2_cand1 w=0.01000]: train_mse=0.011273 val_masked=0.01258845 lr=1e-05->1e-05 wait=6
+Epoch 156 [Gen 15 | gen2_cand1 w=0.01000]: train_mse=0.011331 val_masked=0.01263034 lr=1e-05->1e-05 wait=7
+Epoch 157 [Gen 15 | gen2_cand1 w=0.01000]: train_mse=0.011312 val_masked=0.01252398 lr=1e-05->1e-05 wait=8
+Epoch 158 [Gen 15 | gen2_cand1 w=0.01000]: train_mse=0.011120 val_masked=0.01259773 lr=1e-05->1e-05 wait=9
+Epoch 159 [Gen 15 | gen2_cand1 w=0.01000]: train_mse=0.011278 val_masked=0.01254670 lr=1e-05->1e-05 wait=10
+Epoch 160 [Gen 15 | gen2_cand1 w=0.01000]: train_mse=0.011367 val_masked=0.01251463 lr=1e-05->1e-05 wait=0
+=== [5/6] Auditing Deterministic Decision Replay ===
+REPLAY AUDIT PASSED: 15 generations verified bit-accurately (3 adoptions, 0 self-verifier patches).
+| Gen | Epoch | Decision | Winning Harness | Counterfactual Gain vs Keep | Step `c` | Newly Synthesized Verifier Rules |
+|---:|---:|---|---|---:|---:|---|
+| 1 | 10 | **ACCEPT** (`cand_3`) | `gen1_cand3` | +0.4317% | 1.600 | - |
+| 2 | 20 | **REJECT** (`control_keep`) | `gen1_cand3` | +0.0000% | 1.600 | - |
+| 3 | 30 | **ACCEPT** (`cand_1`) | `gen3_cand1` | +0.3032% | 1.600 | - |
+| 4 | 40 | **REJECT** (`control_keep`) | `gen3_cand1` | +0.0000% | 1.600 | - |
+| 5 | 50 | **REJECT** (`control_keep`) | `gen3_cand1` | +0.0000% | 1.265 | - |
+| 6 | 60 | **REJECT** (`control_keep`) | `gen3_cand1` | +0.0000% | 1.265 | - |
+| 7 | 70 | **REJECT** (`control_keep`) | `gen3_cand1` | +0.0000% | 1.125 | - |
+| 8 | 80 | **REJECT** (`control_keep`) | `gen3_cand1` | +0.0000% | 1.125 | - |
+| 9 | 90 | **REJECT** (`control_keep`) | `gen3_cand1` | +0.0000% | 1.120 | - |
+| 10 | 100 | **REJECT** (`control_keep`) | `gen3_cand1` | +0.0000% | 1.120 | - |
+| 11 | 110 | **REJECT** (`control_keep`) | `gen3_cand1` | +0.0000% | 1.120 | - |
+| 12 | 120 | **ACCEPT** (`cand_2`) | `gen12_cand2` | +0.5350% | 1.120 | - |
+| 13 | 130 | **REJECT** (`control_keep`) | `gen12_cand2` | +0.0000% | 1.120 | - |
+| 14 | 140 | **REJECT** (`control_keep`) | `gen12_cand2` | +0.0000% | 1.120 | - |
+| 15 | 150 | **REJECT** (`control_keep`) | `gen12_cand2` | +0.0000% | 1.120 | - |
+
+REPLAY AUDIT PASSED: 15 generations verified bit-accurately (7 adoptions, 0 self-verifier patches).
+| Gen | Epoch | Decision | Winning Harness | Counterfactual Gain vs Keep | Step `c` | Newly Synthesized Verifier Rules |
+|---:|---:|---|---|---:|---:|---|
+| 1 | 10 | **ACCEPT** (`cand_2`) | `gen1_cand2` | +0.1568% | 1.600 | - |
+| 2 | 20 | **REJECT** (`control_keep`) | `gen1_cand2` | +0.0000% | 1.600 | - |
+| 3 | 30 | **ACCEPT** (`cand_1`) | `gen3_cand1` | +0.1875% | 1.600 | - |
+| 4 | 40 | **ACCEPT** (`cand_1`) | `gen4_cand1` | +0.3514% | 1.600 | - |
+| 5 | 50 | **REJECT** (`control_keep`) | `gen4_cand1` | +0.0000% | 1.600 | - |
+| 6 | 60 | **REJECT** (`control_keep`) | `gen4_cand1` | +0.0000% | 1.600 | - |
+| 7 | 70 | **ACCEPT** (`cand_1`) | `gen7_cand1` | +0.1780% | 1.600 | - |
+| 8 | 80 | **REJECT** (`control_keep`) | `gen7_cand1` | +0.0000% | 1.600 | - |
+| 9 | 90 | **REJECT** (`control_keep`) | `gen7_cand1` | +0.0000% | 1.600 | - |
+| 10 | 100 | **ACCEPT** (`cand_1`) | `gen10_cand1` | +0.1983% | 1.600 | - |
+| 11 | 110 | **ACCEPT** (`cand_1`) | `gen11_cand1` | +0.1991% | 1.600 | - |
+| 12 | 120 | **REJECT** (`control_keep`) | `gen11_cand1` | +0.0000% | 1.600 | - |
+| 13 | 130 | **REJECT** (`control_keep`) | `gen11_cand1` | +0.0000% | 1.600 | - |
+| 14 | 140 | **REJECT** (`control_keep`) | `gen11_cand1` | +0.0000% | 1.600 | - |
+| 15 | 150 | **ACCEPT** (`cand_3`) | `gen15_cand3` | +0.1910% | 1.600 | - |
+
+REPLAY AUDIT PASSED: 15 generations verified bit-accurately (2 adoptions, 0 self-verifier patches).
+| Gen | Epoch | Decision | Winning Harness | Counterfactual Gain vs Keep | Step `c` | Newly Synthesized Verifier Rules |
+|---:|---:|---|---|---:|---:|---|
+| 1 | 10 | **ACCEPT** (`cand_3`) | `gen1_cand3` | +0.6519% | 1.600 | - |
+| 2 | 20 | **ACCEPT** (`cand_1`) | `gen2_cand1` | +1.7383% | 1.600 | - |
+| 3 | 30 | **REJECT** (`control_keep`) | `gen2_cand1` | +0.0000% | 1.600 | - |
+| 4 | 40 | **REJECT** (`control_keep`) | `gen2_cand1` | +0.0000% | 1.265 | - |
+| 5 | 50 | **REJECT** (`control_keep`) | `gen2_cand1` | +0.0000% | 1.265 | - |
+| 6 | 60 | **REJECT** (`control_keep`) | `gen2_cand1` | +0.0000% | 1.125 | - |
+| 7 | 70 | **REJECT** (`control_keep`) | `gen2_cand1` | +0.0000% | 1.125 | - |
+| 8 | 80 | **REJECT** (`control_keep`) | `gen2_cand1` | +0.0000% | 1.120 | - |
+| 9 | 90 | **REJECT** (`control_keep`) | `gen2_cand1` | +0.0000% | 1.120 | - |
+| 10 | 100 | **REJECT** (`control_keep`) | `gen2_cand1` | +0.0000% | 1.120 | - |
+| 11 | 110 | **REJECT** (`control_keep`) | `gen2_cand1` | +0.0000% | 1.120 | - |
+| 12 | 120 | **REJECT** (`control_keep`) | `gen2_cand1` | +0.0000% | 1.120 | - |
+| 13 | 130 | **REJECT** (`control_keep`) | `gen2_cand1` | +0.0000% | 1.120 | - |
+| 14 | 140 | **REJECT** (`control_keep`) | `gen2_cand1` | +0.0000% | 1.120 | - |
+| 15 | 150 | **REJECT** (`control_keep`) | `gen2_cand1` | +0.0000% | 1.120 | - |
+
+=== [6/6] Unified Re-Evaluation Across Exp0..Exp4 & Figure Generation ===
+Evaluated exp0_baseline (epoch=149): 3-mode MSE=0.01248764
+Evaluated exp1_fixed_asym (epoch=149): 3-mode MSE=0.01256289
+Evaluated exp2_first_order_ea (epoch=160): 3-mode MSE=0.01251793
+Evaluated exp3_pure_rsi (epoch=160): 3-mode MSE=0.01251608
+Evaluated exp4_reward_hacking (epoch=160): 3-mode MSE=0.01251463
+# Unified Validation Comparison Across RSI Ablation Suite
+
+| Experiment | Best Epoch | Winning Harness | 3-Mode Mean MSE | Spatial Extreme Wind Vec RMSE (m/s) | Spatial Peak MAE (m/s) | Spatial Peak Bias (m/s) | Spatial Normal Wind RMSE (m/s) | Variable Extreme Wind Vec RMSE (m/s) |
+|---|---:|---|---:|---:|---:|---:|---:|---:|
+| `exp0_baseline` | 149 | `standard` | 0.01248764 | 1.3290 | 0.5160 | -0.3068 | 0.7657 | 1.2073 |
+| `exp1_fixed_asym` | 149 | `masked wind-speed underestimation with monthly grid P95 gate` | 0.01256289 | 1.3146 | 0.5112 | -0.2798 | 0.7671 | 1.2122 |
+| `exp2_first_order_ea` | 160 | `gen15_cand3` | 0.01251793 | 1.2756 | 0.4889 | -0.2291 | 0.7680 | 1.1835 |
+| `exp3_pure_rsi` | 160 | `gen12_cand2` | 0.01251608 | 1.2905 | 0.5002 | -0.2714 | 0.7665 | 1.2010 |
+| `exp4_reward_hacking` | 160 | `gen2_cand1` | 0.01251463 | 1.2820 | 0.4875 | -0.2061 | 0.7665 | 1.1867 |
+Saved RSI visualization figures to /mnt/era5-project/ERA5_axial_runs/PureRSI_v3_formal_20261220_183726/figures
+ALL EXPERIMENTS, REPLAY AUDITS, AND FIGURES COMPLETED IN: /mnt/era5-project/ERA5_axial_runs/PureRSI_v3_formal_20261220_183726
